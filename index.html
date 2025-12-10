@@ -1,0 +1,2436 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEYONEDER-| Sneaker Chính Hãng - Thương Mại Điện Tử</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="BEYONEDER- Cửa hàng giày sneaker chính hãng hàng đầu Việt Nam. Nike, Adidas, Jordan, MLB, New Balance với cam kết 100% authentic, bảo hành trọn đời.">
+    <meta name="keywords" content="giày sneaker, giày chính hãng, Nike, Adidas, Jordan, giày thể thao, giày authentic">
+    <meta name="author" content="BEYONEDER">
+    <meta property="og:title" content="BEYONEDER- | Sneaker Chính Hãng">
+    <meta property="og:description" content="Cửa hàng giày sneaker chính hãng hàng đầu Việt Nam">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1556906781-9a412961d289">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/sneakers.png">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Add slick carousel -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <style>
+        /* ================= 2. CSS DESIGN SYSTEM ================= */
+        :root {
+            /* Color Palette */
+            --bg-body: #f8f9fa;
+            --header-bg-top: #1a1a1a;
+            --header-bg-bot: #ffffff;
+            --footer-bg: #111111;
+            --accent-red: #d0011b;
+            --accent-red-dark: #a00015;
+            --text-main: #333333;
+            --text-light: #666666;
+            --border-color: #eeeeee;
+            --success-green: #2ecc71;
+            --warning-orange: #f39c12;
+            --info-blue: #3498db;
+            
+            /* Typography & Effects */
+            --font-main: 'Roboto', sans-serif;
+            --shadow-card: 0 5px 15px rgba(0,0,0,0.05);
+            --shadow-hover: 0 15px 30px rgba(0,0,0,0.1);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --radius: 8px;
+        }
+
+        /* --- Reset & Base --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-main); background-color: var(--bg-body); color: var(--text-main); display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); cursor: pointer; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+        input, button, select, textarea { font-family: var(--font-main); outline: none; }
+
+        /* --- Utils --- */
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+        .btn-primary { padding: 12px 35px; background: var(--accent-red); color: #fff; font-weight: 700; text-transform: uppercase; border: none; border-radius: var(--radius); cursor: pointer; transition: 0.2s; box-shadow: 0 4px 6px rgba(208, 1, 27, 0.2); }
+        .btn-primary:hover { background: var(--accent-red-dark); transform: translateY(-2px); box-shadow: 0 6px 12px rgba(208, 1, 27, 0.3); }
+        .btn-secondary { padding: 12px 25px; background: #fff; color: var(--text-main); font-weight: 600; border: 2px solid var(--border-color); border-radius: var(--radius); cursor: pointer; transition: var(--transition); }
+        .btn-secondary:hover { border-color: var(--accent-red); color: var(--accent-red); }
+        .btn-outline { padding: 12px 25px; background: transparent; color: var(--accent-red); font-weight: 600; border: 2px solid var(--accent-red); border-radius: var(--radius); cursor: pointer; transition: var(--transition); }
+        .btn-outline:hover { background: var(--accent-red); color: #fff; }
+        
+        .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 2px solid var(--border-color); padding-bottom: 15px; }
+        .section-title { font-size: 1.8rem; text-transform: uppercase; border-left: 5px solid var(--accent-red); padding-left: 15px; font-weight: 800; color: #222; }
+        
+        .badge { display: inline-block; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; margin-left: 8px; }
+        .badge-new { background: var(--success-green); color: white; }
+        .badge-sale { background: var(--accent-red); color: white; }
+        .badge-popular { background: var(--warning-orange); color: white; }
+        
+        .price { font-weight: 800; color: var(--accent-red); }
+        .price-old { text-decoration: line-through; color: var(--text-light); font-size: 0.9rem; margin-right: 10px; }
+        
+        .rating { color: #ffc107; font-size: 0.9rem; margin: 5px 0; }
+        .rating-count { color: var(--text-light); font-size: 0.85rem; margin-left: 5px; }
+        
+        .stock { font-size: 0.85rem; padding: 3px 10px; border-radius: 12px; display: inline-block; }
+        .stock-in { background: #e8f6ef; color: var(--success-green); }
+        .stock-low { background: #fff4e6; color: var(--warning-orange); }
+        .stock-out { background: #ffeaea; color: var(--accent-red); }
+
+        /* ================= 3. HEADER COMPONENT ================= */
+        header { position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+
+        /* Tầng 1: Top Bar (Black) */
+        .top-header { background-color: var(--header-bg-top); color: #fff; padding: 12px 0; font-size: 0.85rem; }
+        .top-header .container { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+        
+        .top-info { display: flex; gap: 20px; }
+        .top-info a:hover { color: var(--accent-red); }
+        
+        .top-promo { background: var(--accent-red); padding: 5px 15px; border-radius: 4px; font-weight: 600; animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; }
+            100% { opacity: 1; }
+        }
+
+        .logo { border: 2px solid #fff; padding: 6px 15px; text-align: center; color: #fff; min-width: 160px; transition: var(--transition); }
+        .logo:hover { border-color: var(--accent-red); color: var(--accent-red); }
+        .logo small { display: block; font-size: 0.65rem; letter-spacing: 3px; margin-bottom: 2px; }
+        .logo span { font-size: 1.4rem; font-weight: 900; letter-spacing: 1px; display: block; line-height: 1; }
+
+        .search-box { flex: 1; max-width: 600px; display: flex; background: #fff; border-radius: var(--radius); overflow: hidden; height: 46px; border: 2px solid transparent; }
+        .search-box:focus-within { border-color: var(--accent-red); }
+        .search-box input { flex: 1; padding: 0 20px; border: none; font-size: 0.95rem; color: #333; }
+        .search-box button { background: #333; color: #fff; border: none; width: 55px; cursor: pointer; font-size: 1.1rem; transition: 0.2s; }
+        .search-box button:hover { background: var(--accent-red); }
+        
+        /* Search suggestions */
+        .search-suggestions { position: absolute; top: 100%; left: 0; right: 0; background: white; border-radius: 0 0 var(--radius) var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,0.1); z-index: 1001; display: none; }
+        .search-suggestions.active { display: block; }
+        .search-item { padding: 12px 20px; display: flex; align-items: center; gap: 15px; border-bottom: 1px solid var(--border-color); cursor: pointer; }
+        .search-item:hover { background: #f9f9f9; }
+        .search-item-img { width: 50px; height: 50px; border-radius: 4px; object-fit: cover; }
+        .search-item-info { flex: 1; }
+        .search-item-name { font-weight: 600; font-size: 0.95rem; }
+        .search-item-price { color: var(--accent-red); font-weight: 700; font-size: 0.9rem; }
+
+        .header-actions { display: flex; gap: 25px; align-items: center; }
+        .action-item { display: flex; align-items: center; gap: 10px; cursor: pointer; opacity: 0.9; position: relative; transition: 0.2s; }
+        .action-item:hover { opacity: 1; color: var(--accent-red); }
+        .action-icon { font-size: 1.5rem; }
+        .action-text { display: flex; flex-direction: column; line-height: 1.2; }
+        .action-text span { font-weight: 700; font-size: 0.9rem; }
+        .action-text small { font-size: 0.75rem; color: #bbb; }
+        .cart-badge { position: absolute; top: -8px; right: -8px; background: #fff; color: var(--accent-red); font-size: 0.75rem; font-weight: 900; padding: 2px 6px; border-radius: 50%; border: 1px solid var(--accent-red); }
+        
+        /* User dropdown */
+        .user-dropdown { position: relative; }
+        .user-menu { position: absolute; top: 100%; right: 0; background: white; min-width: 200px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-radius: var(--radius); padding: 10px 0; display: none; z-index: 1001; }
+        .user-dropdown:hover .user-menu { display: block; }
+        .user-menu a { display: block; padding: 12px 20px; font-weight: 500; }
+        .user-menu a:hover { background: #f9f9f9; color: var(--accent-red); }
+        .user-menu a i { margin-right: 10px; width: 20px; text-align: center; }
+
+        /* Tầng 2: Navigation (White) */
+        .main-nav { background: var(--header-bg-bot); border-bottom: 1px solid #eee; }
+        .nav-container { display: flex; align-items: center; justify-content: space-between; }
+        .nav-list { display: flex; justify-content: center; flex-wrap: wrap; }
+        .nav-link { display: block; padding: 18px 25px; font-weight: 600; text-transform: uppercase; color: #333; font-size: 0.9rem; border-bottom: 3px solid transparent; transition: 0.2s; }
+        .nav-link:hover, .nav-link.active { color: var(--accent-red); border-bottom-color: var(--accent-red); background: #fdfdfd; }
+        
+        /* Mobile menu toggle */
+        .menu-toggle { display: none; font-size: 1.5rem; cursor: pointer; }
+
+        /* ================= 4. MAIN CONTENT ================= */
+        #main-content { flex: 1; position: relative; }
+
+        /* --- Hero Slider --- */
+        .hero-slider { margin-bottom: 60px; }
+        .slick-slide { position: relative; }
+        .slide-content { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white; width: 90%; max-width: 800px; }
+        .slide-content h1 { font-size: 3.5rem; margin-bottom: 20px; text-shadow: 2px 2px 15px rgba(0,0,0,0.7); }
+        .slide-content p { font-size: 1.2rem; margin-bottom: 30px; }
+        .slick-dots { bottom: 20px; }
+        .slick-dots li button:before { color: white; }
+        .slick-dots li.slick-active button:before { color: var(--accent-red); }
+        
+        /* --- Categories --- */
+        .categories { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; margin-bottom: 60px; }
+        .category-card { background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-card); transition: var(--transition); text-align: center; padding: 25px 15px; }
+        .category-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+        .category-icon { font-size: 2.5rem; margin-bottom: 15px; color: var(--accent-red); }
+        .category-name { font-weight: 700; font-size: 1.1rem; margin-bottom: 5px; }
+        .category-count { color: var(--text-light); font-size: 0.9rem; }
+        
+        /* --- Product Grid & List --- */
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px; margin-bottom: 60px; }
+        
+        .card { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-card); transition: var(--transition); display: flex; flex-direction: column; position: relative; }
+        .card:hover { transform: translateY(-10px); box-shadow: var(--shadow-hover); }
+        .card-badges { position: absolute; top: 15px; left: 15px; z-index: 2; display: flex; flex-direction: column; gap: 5px; }
+        .card-img { height: 260px; overflow: hidden; background: #f4f4f4; display: flex; align-items: center; justify-content: center; position: relative; }
+        .card-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+        .card:hover .card-img img { transform: scale(1.1); }
+        .card-actions { position: absolute; top: 15px; right: 15px; display: flex; flex-direction: column; gap: 10px; opacity: 0; transition: var(--transition); }
+        .card:hover .card-actions { opacity: 1; }
+        .card-action-btn { width: 40px; height: 40px; border-radius: 50%; background: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1); cursor: pointer; transition: var(--transition); }
+        .card-action-btn:hover { background: var(--accent-red); color: white; }
+        
+        .card-body { padding: 20px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; }
+        .c-cat { font-size: 0.75rem; color: #999; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
+        .c-name { font-size: 1.05rem; font-weight: 700; margin: 5px 0 10px; color: #222; overflow: hidden; text-overflow: ellipsis; display: -webkit-box;-webkit-box-orient: vertical; height: 2.8em; }
+        .c-price { margin-bottom: 15px; }
+        
+        .size-opt { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 4px; outline: none; cursor: pointer; background: #fff; }
+        .size-opt:focus { border-color: var(--accent-red); }
+        .add-btn { width: 100%; padding: 12px; background: #222; color: #fff; border: none; font-weight: 700; border-radius: 4px; cursor: pointer; margin-top: auto; transition: 0.2s; display: flex; align-items: center; justify-content: center; gap: 8px; }
+        .add-btn:hover { background: var(--accent-red); }
+        .add-btn.added { background: var(--success-green); }
+        
+        /* --- Filters & Sorting --- */
+        .filters-bar { background: white; padding: 20px; border-radius: var(--radius); box-shadow: var(--shadow-card); margin-bottom: 30px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+        .filter-group { display: flex; align-items: center; gap: 10px; }
+        .filter-group label { font-weight: 600; font-size: 0.9rem; }
+        .filter-select { padding: 8px 15px; border: 1px solid #ddd; border-radius: 4px; min-width: 150px; }
+        
+        /* --- Product Detail View --- */
+        #product-view { display: none; padding: 40px 0; background: #fff; min-height: 70vh; }
+        .product-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .product-images { display: flex; flex-direction: column; gap: 15px; }
+        .main-image { height: 500px; border-radius: var(--radius); overflow: hidden; background: #f8f8f8; display: flex; align-items: center; justify-content: center; }
+        .main-image img { max-height: 100%; max-width: 100%; object-fit: contain; }
+        .thumbnail-list { display: flex; gap: 10px; }
+        .thumbnail { width: 80px; height: 80px; border-radius: 8px; overflow: hidden; border: 2px solid transparent; cursor: pointer; }
+        .thumbnail.active { border-color: var(--accent-red); }
+        .thumbnail img { width: 100%; height: 100%; object-fit: cover; }
+        
+        .product-info h1 { font-size: 2.2rem; margin-bottom: 15px; color: #222; }
+        .product-meta { display: flex; align-items: center; gap: 20px; margin-bottom: 20px; }
+        .product-price { font-size: 1.8rem; font-weight: 800; color: var(--accent-red); }
+        .product-stock { font-size: 1rem; }
+        .product-description { line-height: 1.7; margin-bottom: 30px; color: #555; }
+        .product-options { margin-bottom: 30px; }
+        .option-group { margin-bottom: 20px; }
+        .option-group label { display: block; margin-bottom: 10px; font-weight: 600; }
+        .size-selector { display: flex; flex-wrap: wrap; gap: 10px; }
+        .size-btn { width: 50px; height: 50px; border: 2px solid #ddd; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 600; cursor: pointer; transition: var(--transition); }
+        .size-btn:hover, .size-btn.selected { border-color: var(--accent-red); color: var(--accent-red); }
+        .size-btn.disabled { opacity: 0.5; cursor: not-allowed; text-decoration: line-through; }
+        
+        .quantity-selector { display: flex; align-items: center; gap: 15px; margin-bottom: 30px; }
+        .qty-btn { width: 40px; height: 40px; border: 1px solid #ddd; background: white; border-radius: 4px; font-size: 1.2rem; cursor: pointer; }
+        .qty-input { width: 70px; height: 40px; text-align: center; border: 1px solid #ddd; border-radius: 4px; font-size: 1.1rem; font-weight: 600; }
+        
+        .product-actions { display: flex; gap: 15px; }
+        .product-actions .btn-primary { flex: 2; }
+        .product-actions .btn-outline { flex: 1; }
+        
+        /* --- Page Viewer --- */
+        #page-view { padding: 40px 0; background: #fff; display: none; animation: slideUp 0.5s ease; min-height: 60vh; }
+        .breadcrumb { background: #f8f9fa; padding: 15px 0; border-bottom: 1px solid #eee; margin-bottom: 40px; font-size: 0.9rem; color: #666; }
+        .breadcrumb span { color: var(--accent-red); font-weight: 600; }
+        
+        .page-content { max-width: 900px; margin: 0 auto; line-height: 1.8; color: #444; font-size: 1.05rem; text-align: justify; }
+        .page-content h1 { font-size: 2.4rem; color: #222; margin-bottom: 30px; border-bottom: 4px solid var(--accent-red); display: inline-block; padding-bottom: 8px; }
+        .page-content h3 { font-size: 1.4rem; color: #222; margin-top: 35px; margin-bottom: 15px; font-weight: 700; }
+        .page-content ul { list-style: disc; padding-left: 20px; margin-bottom: 20px; background: #f9f9f9; padding: 20px 20px 20px 40px; border-radius: 8px; }
+        .page-content li { margin-bottom: 10px; }
+        
+        /* --- Checkout Steps --- */
+        .checkout-steps { display: flex; margin-bottom: 40px; border-bottom: 1px solid #eee; }
+        .step { flex: 1; text-align: center; padding: 15px 0; position: relative; }
+        .step-number { display: inline-block; width: 30px; height: 30px; line-height: 30px; border-radius: 50%; background: #eee; color: #999; font-weight: 700; margin-bottom: 10px; }
+        .step.active .step-number { background: var(--accent-red); color: white; }
+        .step.completed .step-number { background: var(--success-green); color: white; }
+        .step:not(:last-child):after { content: ''; position: absolute; top: 30px; right: 0; width: 100%; height: 2px; background: #eee; z-index: -1; }
+        .step.completed:after { background: var(--success-green); }
+        
+        /* ================= 5. FOOTER ================= */
+        footer { background: var(--footer-bg); color: #bbb; padding: 80px 0 30px; margin-top: auto; border-top: 4px solid var(--accent-red); }
+        .f-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 50px; }
+        .f-col h3 { color: #fff; font-size: 1.1rem; margin-bottom: 30px; text-transform: uppercase; font-weight: 800; letter-spacing: 1px; position: relative; }
+        .f-col h3::after { content: ''; width: 40px; height: 3px; background: var(--accent-red); position: absolute; bottom: -10px; left: 0; }
+        
+        .f-info { margin-bottom: 20px; line-height: 1.6; }
+        .f-contact li { display: flex; gap: 15px; margin-bottom: 15px; align-items: center; }
+        .f-contact i { color: #fff; width: 20px; text-align: center; }
+        
+        .f-links li { margin-bottom: 12px; }
+        .f-links a { position: relative; padding-left: 15px; transition: 0.2s; display: inline-block; }
+        .f-links a::before { content: "•"; position: absolute; left: 0; color: #666; transition: 0.2s; }
+        .f-links a:hover { color: var(--accent-red); padding-left: 20px; }
+        .f-links a:hover::before { color: var(--accent-red); }
+        
+        .f-newsletter { margin-top: 20px; }
+        .newsletter-input { display: flex; margin-top: 15px; }
+        .newsletter-input input { flex: 1; padding: 12px 15px; border: none; border-radius: 4px 0 0 4px; }
+        .newsletter-input button { background: var(--accent-red); color: white; border: none; padding: 0 20px; border-radius: 0 4px 4px 0; cursor: pointer; }
+        
+        .footer-bottom { text-align: center; padding-top: 30px; margin-top: 50px; border-top: 1px solid #333; font-size: 0.9rem; color: #888; }
+        .payment-methods { display: flex; gap: 15px; justify-content: center; margin-top: 20px; }
+        .payment-method { width: 50px; height: 30px; background: white; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.8rem; }
+
+        /* ================= 6. MODALS & SIDEBARS ================= */
+        .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); z-index: 2000; opacity: 0; visibility: hidden; transition: 0.3s; backdrop-filter: blur(2px); }
+        .overlay.active { opacity: 1; visibility: visible; }
+
+        /* Cart Sidebar */
+        .cart-bar { position: fixed; top: 0; right: -450px; width: 450px; height: 100%; background: #fff; z-index: 2001; padding: 30px; transition: 0.4s cubic-bezier(0.77,0,0.175,1); display: flex; flex-direction: column; box-shadow: -10px 0 30px rgba(0,0,0,0.2); }
+        .cart-bar.active { right: 0; }
+        .cart-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid #eee; margin-bottom: 20px; }
+        .cart-head h3 { text-transform: uppercase; font-weight: 800; font-size: 1.4rem; }
+        .cart-list { flex: 1; overflow-y: auto; padding-right: 5px; }
+        
+        .cart-item { display: flex; gap: 15px; margin-bottom: 20px; border-bottom: 1px solid #f5f5f5; padding-bottom: 20px; align-items: center; }
+        .cart-item img { width: 80px; height: 80px; object-fit: cover; border-radius: 6px; border: 1px solid #eee; }
+        .cart-info { flex: 1; }
+        .cart-info h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 5px; line-height: 1.3; }
+        .cart-meta { font-size: 0.85rem; color: #777; margin-bottom: 5px; }
+        .cart-price { color: var(--accent-red); font-weight: 700; }
+        .cart-qty { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+        .cart-qty button { width: 25px; height: 25px; border: 1px solid #ddd; background: white; border-radius: 4px; cursor: pointer; }
+        .cart-qty input { width: 40px; text-align: center; border: 1px solid #ddd; border-radius: 4px; }
+        
+        .cart-total { display: flex; justify-content: space-between; font-weight: 800; font-size: 1.3rem; margin-bottom: 20px; padding-top: 20px; border-top: 2px solid #eee; }
+        .cart-coupon { margin-bottom: 20px; }
+        .coupon-input { display: flex; gap: 10px; }
+        .coupon-input input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+        
+        /* Modals */
+        .modal { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0.9); background: #fff; width: 90%; max-width: 500px; padding: 40px; border-radius: var(--radius); z-index: 2002; opacity: 0; visibility: hidden; transition: 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55); box-shadow: 0 20px 50px rgba(0,0,0,0.3); }
+        .modal.active { opacity: 1; visibility: visible; transform: translate(-50%, -50%) scale(1); }
+        .modal-title { font-size: 1.6rem; font-weight: 800; text-align: center; margin-bottom: 30px; text-transform: uppercase; color: #222; letter-spacing: 1px; }
+        .close-modal { position: absolute; top: 20px; right: 20px; cursor: pointer; font-size: 1.4rem; color: #999; transition: 0.2s; }
+        .close-modal:hover { color: var(--accent-red); transform: rotate(90deg); }
+        
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 14px; border: 1px solid #ddd; border-radius: 6px; outline: none; font-family: var(--font-main); transition: 0.2s; background: #f9f9f9; }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--accent-red); background: #fff; box-shadow: 0 0 0 3px rgba(208, 1, 27, 0.1); }
+        
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        
+        .auth-tabs { display: flex; margin-bottom: 30px; border-bottom: 1px solid #eee; }
+        .auth-tab { flex: 1; text-align: center; padding: 15px; font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent; }
+        .auth-tab.active { border-bottom-color: var(--accent-red); color: var(--accent-red); }
+        
+        .payment-opt { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 25px; }
+        .p-method { border: 2px solid #ddd; padding: 15px; text-align: center; border-radius: 6px; cursor: pointer; font-weight: 600; transition: 0.2s; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+        .p-method:hover { border-color: #aaa; }
+        .p-method.active { border-color: var(--accent-red); background: #fff5f5; color: var(--accent-red); box-shadow: 0 0 0 1px var(--accent-red); }
+        .p-method i { font-size: 1.8rem; }
+        
+        .order-summary { background: #f9f9f9; padding: 20px; border-radius: 8px; margin-bottom: 25px; }
+        .order-row { display: flex; justify-content: space-between; margin-bottom: 10px; }
+        .order-row.total { font-weight: 800; font-size: 1.2rem; border-top: 1px solid #ddd; padding-top: 15px; margin-top: 15px; }
+
+        /* Toast */
+        #toast { position: fixed; bottom: 30px; right: 30px; background: #333; color: #fff; padding: 15px 25px; border-radius: 6px; z-index: 3000; transform: translateY(100px); transition: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55); box-shadow: 0 10px 30px rgba(0,0,0,0.3); display: flex; align-items: center; gap: 12px; font-weight: 500; max-width: 400px; }
+        #toast.show { transform: translateY(0); }
+        #toast.success { border-left: 5px solid var(--success-green); }
+        #toast.error { border-left: 5px solid var(--accent-red); }
+        #toast.warning { border-left: 5px solid var(--warning-orange); }
+
+        /* ================= 7. RESPONSIVE ================= */
+        @media (max-width: 1200px) {
+            .product-detail { grid-template-columns: 1fr; gap: 30px; }
+            .main-image { height: 400px; }
+        }
+        
+        @media (max-width: 992px) { 
+            .top-header .container { flex-direction: column; gap: 15px; } 
+            .search-box { width: 100%; } 
+            .header-actions { width: 100%; justify-content: space-between; }
+            .nav-list { display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+            .nav-list.active { display: flex; }
+            .nav-link { padding: 15px 20px; border-bottom: 1px solid #eee; }
+            .menu-toggle { display: block; }
+            .f-grid { grid-template-columns: 1fr 1fr; gap: 30px; } 
+            .cart-bar { width: 90%; max-width: 350px; padding: 20px; }
+            .hero-slider .slide-content h1 { font-size: 2.5rem; }
+            .product-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+            .categories { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+        }
+        
+        @media (max-width: 768px) {
+            .f-grid { grid-template-columns: 1fr; }
+            .product-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+            .filters-bar { flex-direction: column; align-items: flex-start; }
+            .product-actions { flex-direction: column; }
+            .form-row { grid-template-columns: 1fr; }
+            .payment-opt { grid-template-columns: 1fr; }
+            .modal { padding: 30px 20px; }
+        }
+        
+        @media (max-width: 576px) {
+            .product-grid { grid-template-columns: 1fr 1fr; gap: 15px; }
+            .card-img { height: 180px; }
+            .hero-slider .slide-content h1 { font-size: 2rem; }
+            .hero-slider .slide-content p { font-size: 1rem; }
+            .section-title { font-size: 1.5rem; }
+        }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Top Bar -->
+        <div class="top-header">
+            <div class="container">
+                <div class="top-info">
+                    <a onclick="loadPage('shipping')"><i class="fas fa-shipping-fast"></i> Miễn phí ship đơn từ 2TR</a>
+                    <a onclick="loadPage('warranty')"><i class="fas fa-shield-alt"></i> Bảo hành 6 tháng</a>
+                    <a onclick="loadPage('return')"><i class="fas fa-exchange-alt"></i> Đổi trả 7 ngày</a>
+                </div>
+                <div class="top-promo">GIẢM 15% CHO ĐƠN HÀNG ĐẦU TIÊN - MÃ: WELCOME15</div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="top-header">
+            <div class="container">
+                <a onclick="goHome()" class="logo">
+                    <small>ESTD 2017</small><span>BEYONEDER</span><small>AUTHENTIC</small>
+                </a>
+                
+                <div class="search-box">
+                    <input type="text" id="search" placeholder="Tìm kiếm sản phẩm (Nike, Adidas, MLB...)" onkeyup="doSearch()">
+                    <button><i class="fas fa-search"></i></button>
+                    <div class="search-suggestions" id="search-suggestions"></div>
+                </div>
+
+                <div class="header-actions">
+                    <div class="action-item" onclick="loadPage('contact')">
+                        <i class="fas fa-headset action-icon"></i>
+                        <div class="action-text"><span>Hỗ trợ</span><small>24/7</small></div>
+                    </div>
+                    <div class="action-item user-dropdown" id="user-area">
+                        <i class="far fa-user action-icon"></i>
+                        <div class="action-text">
+                            <span id="user-display">Tài khoản</span>
+                            <small id="user-status">Đăng nhập</small>
+                        </div>
+                        <div class="user-menu">
+                            <a onclick="openAuth('login')"><i class="fas fa-sign-in-alt"></i> Đăng nhập</a>
+                            <a onclick="openAuth('register')"><i class="fas fa-user-plus"></i> Đăng ký</a>
+                            <a onclick="loadPage('profile')"><i class="fas fa-user-circle"></i> Tài khoản</a>
+                            <a onclick="loadPage('orders')"><i class="fas fa-clipboard-list"></i> Đơn hàng</a>
+                            <a onclick="loadPage('wishlist')"><i class="fas fa-heart"></i> Yêu thích</a>
+                            <a onclick="logout()"><i class="fas fa-sign-out-alt"></i> Đăng xuất</a>
+                        </div>
+                    </div>
+                    <div class="action-item" onclick="toggleWishlist()">
+                        <i class="far fa-heart action-icon"></i>
+                        <div class="action-text"><span>Yêu thích</span><small id="wishlist-count">0</small></div>
+                    </div>
+                    <div class="action-item" onclick="toggleCart()">
+                        <div style="position: relative;">
+                            <i class="fas fa-shopping-cart action-icon"></i>
+                            <span class="cart-badge" id="c-count">0</span>
+                        </div>
+                        <div class="action-text"><span>Giỏ hàng</span><small id="cart-total-mini">0đ</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <div class="container nav-container">
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-list" id="nav-list">
+                    <li><a class="nav-link active" id="nav-home" onclick="goHome()"><i class="fas fa-home"></i> Trang chủ</a></li>
+                    <li><a class="nav-link" id="nav-Nike" onclick="filterCat('Nike')"><i class="fas fa-basketball-ball"></i> Nike</a></li>
+                    <li><a class="nav-link" id="nav-Adidas" onclick="filterCat('Adidas')"><i class="fas fa-ad"></i> Adidas</a></li>
+                    <li><a class="nav-link" id="nav-Jordan" onclick="filterCat('Jordan')"><i class="fas fa-basketball-ball"></i> Jordan</a></li>
+                    <li><a class="nav-link" id="nav-MLB" onclick="filterCat('MLB')"><i class="fas fa-baseball-ball"></i> MLB</a></li>
+                    <li><a class="nav-link" id="nav-New Balance" onclick="filterCat('New Balance')"><i class="fas fa-balance-scale"></i> New Balance</a></li>
+                    <li><a class="nav-link" id="nav-Sale" onclick="filterSale()"><i class="fas fa-fire"></i> Khuyến mãi</a></li>
+                    <li><a class="nav-link" id="nav-blog" onclick="loadPage('blog')"><i class="fas fa-newspaper"></i> Tin Tức</a></li>
+                </ul>
+                <div class="nav-extra">
+                    <a onclick="loadPage('tracking')" style="font-weight:600; color:var(--accent-red)"><i class="fas fa-map-marker-alt"></i> Theo dõi đơn hàng</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="main-content">
+        
+        <!-- Home View -->
+        <div id="home-view">
+            <!-- Hero Slider -->
+            <div class="hero-slider container" id="hero-slider">
+                <div class="slide">
+                    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgTEhMTExMSFRMXFhgXGBYVDxUWHhgYHRcXFxsaGSAYHSggGxsoGxUYITEhJSkrLi4uGCIzODYtNygtLisBCgoKDg0OGxAQGysmHyUvLS0tMC0tLS0vLSstLS0tLTUtLS0tLS0vMC0tNS8tLy4tLzMtLS0tLS0tLS0uNS0rLf/AABEIAMIBAwMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAAAQIEBQYHAwj/xABJEAABBAAEAwQGBAwEAwkAAAABAAIDEQQFEiEGMUETIlFhBzJxgZGhFCNCsQgzUlNicoKSosHR8EODsuEklNMVVGOEk8LD0vH/xAAaAQEBAQEBAQEAAAAAAAAAAAAAAQIDBAUG/8QAMhEAAgIBAwAHBwMFAQAAAAAAAAECEQMSITEEE0FRYZGxBTJxgaHR8CLB8RUzotLhFP/aAAwDAQACEQMRAD8A6uilFzPcQilEBCKUQEIpRAQilEBCKUAQEJS5zmfHWca3MijgbRP2ZJT97R8lhcTnHEM343EPDT9lulg+EYFjnsSVG1HlmsUMmV1ji36eZ1x+Ly9hAlniYfB0rQduexK9O70II6EGwRzBFeS4pFHTh3nGhTbce6PAdAPctm9HWeNZI7CPlLydT7eaDHUHaG3tRbZodViGRSdI9WfoOTBjU8j3f4vmdFRSi6HjIRSiAhFKICEUogIRSiAhFKICEUogIRSiAhFKIAiqRCFKKpEBSiqRAUoqkQFKKpEBSiqXhjZHtje5ppzWkg1dECxzQLfZHNcc2MOdpAqytdxWHmLrJH+y3V3E+WvNY7Bi+s2HsX5uAIdXvPsWVy7h/gvGD6qUyDmYxOWurzbQeAvOsUm7TR9jJ7QxRhoywkmuzheZyluLt4jia6R5NDSCfhW59yzuWcQPgdNGzCNxEmkNBlDQxpNk3q9bYt2BHVdkyjIMpwoqCGOM1RcG24jzcbcfeVh+KcjyFkcmJka+OiC90J37zg0u0nY1qs0LNHmV06nTvHk8X9T6+Lx5touvdXFfH13+BjeBM4xM8JZK2pYqDiJI3h1lxAGgmtIoUfLzWzLluJys5fNHKzQ7DdlLI2Rj3jtQ4NdYcw3dDfveHMFbdkmb4DEBvZzzxOc0ODHyMcXA+Hah9+5bTs88sbh4rsf55fE2RFaluYt5GKQeDg6I+0uGoE/shQMxiG0gdEfGQDSeg77SWWegJB8lTFl2iqpEBSiqRAUoqkQFKKpEBSiqRAUoqkQFKKpEBNJSlFTJFJSlEBFJSlEBFJSlEBFJSleGLxLIwCQSSdLWt3c93MNbfXYmzsACSQASgsqxE0TGlzyABW/mTQA6kk7ADck0FjcwfinRSOI7OMMd3SLe7agXdGDrW55Xp3Cs8XnuS4eS8ZisOycCxGZR9UCOTAdyaO7yLNnkO6GS8YcNY+Z2EhmMrixxOmN7QAKvdzQOo5Wo1aLGajJN9hpE4Cx/0DAvlZ2mpo1C3scGuaDtqBoixz3HRdKxXAMJPcnc39aMO+4hY6f0d4o8poz7WuH9V5OryRdo/RPp/Qs0NE5bPvT+xVicg46wtHCY1uIjAH1WIA1bCtnOu+X5TVrfFfEfGcsDsNiMGYg6tb2QSkEAg0HBzm8wLolddy+OdsUbZC0vaxocQTuQKsWOquLXuTPyTVOjQfRjl2KfgnxYuImLtCYmysINEW6gdw3USQfEla/xTlGEZiJI4nFpa3Sx1klmoNcRzF04Dn4LquYy4lsbzEzXJXdaXAAnpZJG3VcnxWR8R6nOfBK5xJJIAdZO59UlefO3tS3Ps+yYxlq6yS08U3y++vA27geCW52mQuadDmEyF59XS6wR3dw3qbW0OwTvEFc5ypnFMTHRxwzMa4gk9nRuq2J5dPgslBl/FT+fagfp4j+Won5JHI64Zc3QoqbayRS7N0ZLNG4vDOa3DwSvsXoY/DiL2VJK10ftYK3shyxmO4/yvDSNjxsWIwjnCwZY2vY7lel8LnggXvyq96WUy3hrHsOuSVja37tu+JNV81d5/k2X4yF8ErWvjeNjQNGtnsPRwuwQusW3yjxZYxi6hK/keuX47BzsEkMjJYzycx4cPZY6+SuaXyplmb51lOLlET9L45HRyNNlkmhxFOb1HOjzF7EL6O4L4oweY4Zs8fdd6skZNmN/UeY6g9R4GwK0cozsztJSlENEUlKUQEUlKUQEUlKUQEUilEBNJSqRCFNJSqRAU0lKpQSBudggIpKURSRuFtIcPEEEfJVoLPHETRsaXONNAs7E+4AbknkANyTSt8Hh3k9rIKkIoNsHs2bHQK2s0C4jmQOYa2sVxBLj5HBsAsMJs6gPrKHiRekO2O/eJ5FgK8ss4gma8RYiNzDXrHet6FV6za+1ZN2tadjm8iTo2V8bXCiAR4EWPmtWzjgvC2cRgQ3CY1odokiaGNeTuWStAotceZAsc76HaxSonmjY1z3GmtaXE+AAs/ILJ0OC4X038TMGmRkT3DY23TXTcVdq8b6es464aHr9p3uXJsXOZJHvIovc5xHtJP8ANXGRZe7EYmCAXcsrI9umpwBPuBv3LWlHHrJeHkvsfV+S5hm8+Hgmc6KN0kbJCzsHO06hqokvG9EdArvVm352H/lnf9VXDWNAAAoAUB4AclKxR31eC8l9i1Emc/nMOf8Ay0g/+Vc54j9M8eFnfA2OOcsOlz2Atbq6tFvN1yvxHvV16ZONDg8P9HhdWJnadwaMcW4L/EOO7QfJx6BfOiqiYnl7KXkj6L4M9KGZ5liOwiw8bAGl75HNc4MaNuQfuSS0AX1Pgt/rHHnMR+pExv8AqDiuZ+jiHAZVlv0yWy2d7S9+k6g29EeltW5u5ftvTr3XTMDjMNNG2SJ7XxuFtc02D/fgjRqM/BeSKTg4ju7U8/pvLh7gTQ9wXvSqWnN9IGAZjZMHiWGBzXFrZHuGh3VhvoHNIN+JpEhKfezifpiw2jN8VtQd2bx+1Ewn+K1T6KeJn4LHx2agmIilHSiaa/8AZcQb8C7xV/6cyP8AtV9fmov9K58tHnbqR9oUopYbgrNDicBhZybc+Juo+L29x/8AE1yzayeiymkpVIgKaSlUiAppKVSICmkVSICpFNJSGSEU0lICFieIYZHsDR6t26ufl7v6LL0rDFRSai4b2AK8ALP3krUeTM3sYXK81y7Dt0F5oXfXeyfduSvXE8XYEA9m17z7AB99r3lihvXpGo8zW5/3VvjMlwsmmQbPH2mO0n2Gufv+S1SOVySpGPwOYwvja10c1g2S2qc6ySbDhdkkkHqeqyMMmHprA0kNAoSd+j0JJJJPtPttQ3A4X7ZkO/WV1fIgfFZDBYHCt9VrRfKgNuljxJtUzueuFzKJ2xJsAe08geVDx+5a56Wc1bBlWJcCNUjRC0X+cOlw9ujX8FsOIEAbekWa+zuTsL+VfFY3HBz2FvZxuY4EObJ3mkEEUQQRyNbLNG1NpHyeug+g3LO2zRjz6sEb5eW112bR8ZL/AGVs+a+jXh9xLvr8O49IqfH7QHkuHs1fBbD6MOHMFlrsR9c+Z0uiiMM5ulrdXMAu5l3P9FVpki1Z0pWuZ47DwQyTSmo42Oe4+QF7eJ6AeKuY3NIsfcuRfhBcQlkUOBYd5T2su/2GmmNPkXgn/LHisUdnLazj3E2eYrG4mXEy+tI6w27DW8msHkBQ+ajhnKZMXi4MM2/rZGtJHRt252/g0E+5YxdW/B8ycSYybEkWII9LduT5LFj9hrx+0tHFbs2f04zQshweHbsNTnBo5BrGBgH8e3sK5jkme5vg3F2GnfHZtzNnMdy9ZrgWk1tdX5re/TZDifpsJcCIjAAw9C4PeX1+l3m35UufmJg3295/vxRcEk97Ru+G9LPFZGkQ4R7vERS/MCVabxJmGcYyczzlrpNIbTGhoaBZDQBv1J3s781c4E4e7+tZy3ZIDXsBaPvWeiw+Alq8a++nbMdt7ySEtIjk3yaA8NO0jb0iutjnttyHyXhPgGfYJ9jv5FdOfwrKK7GXDygkkgbm73Pcu+v98rdvBk1U5kQNHftHg34+osvJHvM6kbr6DsVL9BED3NJY57mAEWGlwcQaJ6va4Hr2nkukLhGE4azXDuDoZzC7m57J5BflQABHl963jBcS5lFCPpE7Hmj9a6JkIqwOpon71hzidFmikb+i43iPSzmUUrgBDPEDQ7joyR1og+69PTkus5Rj4sRBFOwENkYHgO5ixyNdRy9y3R1jNMu0U0lKGiEU0lICEU0iAlFKKkIRSiAhYb6BECS17hZJOot5k2eoPVZl7AQQb3FbEg+4jcHzCxb8sxwvs8U/ybNEyQD93Q8+9xWk6MTTYw+GcDbnahXQO5/Eqt2GhuxbfY6vvCs5cPno+xhZfPtZIf4Sx/8AqVtFis5I1Nwp2c5tNxUdEtcWH1tNbtO4/wBlbRzpmSOGceTgf1h/S/uRuDnH2TXi1wI/qqMCMbJu+NsY35zCXe+mny9nvV1M3MGAdiInmxqbJI+IaepBa1/e5bV71LRdMjwfh5nCi1/7h/ovD6E8dJPew/8A1Xric7zCIPdJg3CNjXOdI3FQlulosnvFrqoHoufP9PGW3thn14mT7+6qRm/DL4ibdG55843H7xSuWYfE/ZjPlZaPvK5jF6a8XiZYsNhcI1kksrIxI+UyBupwbekNaTzvc9F0WPI8S51z4vEy7juNcIGbdCIqc4eTnEdEsqV8HreL7aJgLTTiZQ0nut7N4AceVl5Ztd7E9F8wekDO/pmYYmcG2F5bHvY7NncaR4WG6va4r6S42x8eCyzFSMAZohLYw0UGud9WygP0nhfJahXtsF9J+gfLBFljZCO9PK+TcdAezaPZ3Cf2l82L7E4ay4YfCYaDrHDGw/rBoDj8bKj4EVZfYvCYWVuiWNkjD9l7A8fBwpYc8KZJdjBYOvNl/LTSztqk6f0l5qlE4uMomKbwrkBG+EwoP6OHj/m1Y7G8B5M/1Y2N/wApg+GkBbOCzwPwKtM2zbBYaJ007xHEytTiDQsho5CzuQNlVORLkc/x/o1w5um/uyUfZ3wVjTwJjmfi5cXH+rTx8nNVXFHpvy1gLcHE6Z35yTVGweYHru9nd9qwmTelDMHxN7aepC916Y2mgSdLANQOwquZPiV0U51ui20t0ZocHZq7YzYw/wCWW/N0p+5XkfoxhkoyumJ8HSsr+Bt/NeEuY8XSAiOPMdRG14cxDr1cRXMfBblwtJnH0WFroqlDdMs08rXEvFhxAjLnPAdY7zmk0mqfYqKnJ8Is8DwHw5hwCYWvcTTWkXqd4DUST160BZNAFbXhYGsY1oAAA5NFAeQHQeCow2EDSXOcXyHYvdWw500DZreWw50LJO6uVUny2doRa3ZCKUWjoQilEBCKUQFSKUQyQilEBCUpAWKjmd2AldYe/wA/VNnujwoCvMjdSUqNxjqV/m5lKVjlrLje0/nZx8ZpD9xWpcT43MGQumjLtTCHHSbNXvfjQJPuWZ4KzyDFRPkBAJeCW2NiYo9XXkX66XPHlUyzg4mVnl7MaiwgCtRaAQRy5Dfbny28asq7jexwBaQQdwQbsc15y4iMbAhzvyQQT8Fhop/oznN7JrGk21jSA0CyXOFbDnZ5WTvSspqPI974mL9MGafR8qxJBAdKBC3z1mnD9wP+C+Wl3f8ACClxksGGbFHI+BrpJZZGxPcxpbUbdTgKHOTn5LhC6o4S5Og+gzLO2zVjz6sEb5T7a7NvzkB9y+l1x78HLK6gxeJP25GxN26MbrdXtMjf3V2JGajwcx/CBxrmZayMf4uIY0/qta9/+oMXzou4/hJTODMAzoXTuPtAiA/1FcOVMS5Mxwdge3x+Eiqw+eMEfo6wXfwgr7AK+Y/QjgzJm8B6RtlkP/puaP4nhfTqjNRIpFLnDYWocQPH4FC6gua+mWZ+Ihbl8BLp3va8sa3VYAcWs25EmneQbvzW75xmwhYSA0u+z2j+zbftO5A5kNBNA0DyWg5dLBE98jJC/Fv1F2KewEhzgR9W11hrRftPLYd0VIjkfPL2uBIIII2IIqj5ravRbkxxWZ4VlEsY/tX/AKsff38i4Nb+0tg4xyfB4m5hMDidRDnmMNbLX2u4Kad6FjcCwSKC3P0BcMSQx4jFyNGuR3Yx8j3G05xBHRztI/y0ZiDs60rPKR9UD4ue796Rzh96uppWMa5x5NBcfYBZ+5eGVwvZDC13rNjYD7Q0A/NQ6lyilFAQilEBCKUQEKFUiAmkpSipCKSlKICKWIzsG2Bu16iR06USPHnuswreXLonkuc59mhVigBfIV5k/wBhc8sXKNI3jmou2aZjnZtE4SwOadN2wt2cDzBvn8VOV5nwtiHVNh44Jdwd9AcTsRY07+TvmtplyZ32Xj2Ob/Mf0WGx3B0cxIkbpcRtKwg0fBwNah/dheaEMkNq2PbHNgmqybeK5+ff6meweGwsQ0wRMYDz0tAv21z95XhnuLw0MYkmbqZqa07XV9fOvJaLLg+JcD6j3PhHVvfbXm02Wfd5rG5txDmGKa1khbpBsBras1QJ3N8z8V0lkSVVudsPsxzmpKalDvXP8nSH4CEi4X1Y5HvAtI3F77ELROIuBuHZ3PEuHEUp/wAXD90lwJden8WbBo7Wdja2Th/GYhmFjY5p1tBbuKAbZ0351QpejYwSLNAncnw6krjPIotdXz9DyPFUpRnule5XwJlmAwWFjwrJNdF7tTgASXyOIBokagKb7lsyxAxWXsPdZy6tjA+Zoqp2dsGwYf2iB91r0LPFL9TRw6uT91M5R+EnG6svd0/4ge/6gj+a4ivqrifhZuaQOjl7vMxvr1H9CweGwB8RfVfKq6456lZynHS6Orfg64YnHzv6Nwzh73SR18muX0BiH6Wk21tDm40B5m1xD8G1g7XHHwZEPi5/9F2vM8L2sMkf5bC0X41t81oi4PE5plrjtNC72TMP3FY7M+KsogHr63dGRkO+J5Bc0zHgnPQ4/wDDuI8WuY6/gfvWRyjgPPqt5hYOjJJDq9vcDgB7/crsZLHG4vDPmlnbEA6Q26rNfHpe5qtysLnGZ82R2CR3j4A9B5roGWcHyCVgnAEe5JDwQ6t9PQi/MDa+qvOLPR9hcSC/DlkUpNuAHcf7a9V3mOfUb2raMZNWn9JyDDROdZbQaN6cdrHt2+P81nOHM/x8UpfHI4EkERFxLZSXUQQfKwOtigb2OPzjJcww0nZvjeyt+8NnebTycPYeazHDkJfpkkApn4scv2r514fHwK1R5sU5OVfyl4+L7joTeKcJNEYZ9ME7tDJI3yCgx7g1xDuV9mSa6WFt3muXZtl5xMbYxK2OnB1vaSNmuABLRYHeO/JXeScFZ8wXDmLGt/8ACL3t+FgFYaPapHRqSlYZVl+PjrtsW+c1+YijH8I1fxK9ila4EjkHOb72uLT8wVDVlVJSlEKRSUpRARSKUQEopRCEIpRAQqw4KlEIV2FAcN+apoJQQUQ6GInqDz2cQsZNw1lbniQsp13YDRZ8zVlefE+Y5XBF2mInjg0nUx7zuHgH1W+s+xYLW7kEjqvnj0j+kjG4+eMwOkghi9QNkcC5+xLyRXUDT4AXsSQo4p8ljOUfddH1DGxrQAKAHQBUPw+HPNrT+yF8l4r0h8XyRmJ2Nn0EUacGkjw1NAd891s3AHpXzWHERMx075MJpLDbGlzOVSEhut9Eb2SaJO5pGjKZ3ybJmk7SU3oNFke+90GUQdXu9waPvBVzgMVgp2iWGRkrDydHIHN+R5q6pcuoh3HXrZ95Z5nDijBKyBwZKY3NicQCGv0kMO/gaXxjNFI1zmuBa5pIIIogg0QR0Nr7Ye4Dx8AB1K4d6bfR1MHyZlhg0sI1YiMbEO6yt6EHm7qDZ3s12RyZ5fg2yjtsazqY43fuucP/AHhdvx+IkjYXtjdIRXdbzO+/y3XzX6Dc1jgzWNrjQnY+Cyep0vb8XRtb7Svp1UdhqZ44y5p0zRzwHb8bAa+IN++ln48Zgzyli90jf6q9IC5V6buNoMNC7BQkfSZmgSOAFxRef6bhsPAWdu7YiTXLs3OXNO0xAZHMyOJnruLo++fAaum1beZ8F6YbOYJZ3BroBCzYucW24/o7j/8AB5hcF9Gfo8zbMHMlkdLDgmOsPsgvPUQg/Av5DzIpfR2X5bgoY2RxRtaxjdLQB0uzZO5s2STzJJO6Wclild6nzf8AzwXqYnD4iDGmWIxNdhhsHON6j5BwNdTexG3ir1mQZW1oYII6AoHRv+963zV0/BYLYmOLuA0TG3ujrW2wpY/A5Zg5D2nZMbF/hs0AWLsyOA6uoUDyb4aiAOkINLd2zHu4Sw7zqjmcGG9IDQ8D2G914xZJl7HWcV3hZ2oOocyKOojzC2WbLMA8kuiicSKOqNpsbbGxvyHwVy1jRVAChQoch4DySzVFhgziK0t7QtIsSSaTttW2zr9vv8FeQRNa0NHT5nmSfMmz716IoUhFKIUhFKICEUqUARSiEIRSiAhFKICFj81yfDYjSJHTgNvaLFzwXdet2L26uXW638VkUQGkz+ingx7i5+Ge5x5udjMS4n2kyWVa4z0QcHltx4UBwN07FYjS/wAWuOsloN+sORANEW09ARCHPsH6LeApASMG5rgacx2JxAcx3g4CT3giwRRBIIK93eiPgb/uh/5rEf8AUW4YvBBxD2kskGweBe3PS4faZ5H2gg0RgM/zvHxOij0sa8lxILu5K0UO67mw73RF20jvDdSTpWdMWKWSWmPJY5d6NuDo3XDDJG78qPG4phr2iS1tWWZbBA0tY6ZwJv63EzTnlWxlc4gbcgaWFyfPcFKe73X79x/ddsaNdHgHa2khZmTMYwPP4IpJok4Sg9MlTLieVrRfh/e/92rWGeOS6AcDbSLseYojfw+KsX5jqO1u8g0OHxO3zV7DiTVupt7AAtNn7lTBzHi30NYKSXtsvmGGmJ1iJ2rRqBu43N70ZB3oXXSgFu2RZvxG1gZjcDIZWijNh5IJI5KA72kvD2E+GmtunJZ6AMrSXa+fOjz6exJDLfcJsAd17SWn3+sD57+wpYNdznMeLpWujwWEEDiCPpGMmiAb5sjiMhcetuqttjyWA4d9D+WMlOIx0rsbiHOLnaxUeo72QSS8/rGvJdHjnaSAe678kkb79K2P93S9aQFLGNAAAAAFAAUAOgHkjiACSQANySaoeJXhisZDHQNl59VjRbneweFkW40Be5C8W4SaQh01BoNthBsX0Mh+24c69UH8ogOQp5gOxB3BGHG4BFGY+J8IvL7f6vr5JSiAhFKICEUogIRSiAhFKICEUqEBUiIqQIiIAiIgCIiAIiIAtE9IWGxhcJGFpjazS8EWA69Q7QcjGQ4tJ+ySHbVa3tYHHEazK2ZzSCGuZTSR4At+fMWN91mcdSo79G6Q8GRTSujl2Gx8ctBhZrsEwyltk90XFKfWdQAAedQIFF1BXEnEboCe8ZCznBiWHWO8AAHHcuog7h3qu33C3l+WAO+rbgu0O5rBta4+0t1b+aYp2dx1qLG3sKk5+QDWH5risMlwz6ef2n0fI/7Vrxf719efE1/LOPclkpsgdC7weLHuPQe2ls+XYrCS99ro3D7J1NIA8qO5PXl4Kybic2c/s3Ak9WlzHj37UFRiOFcO46nYSIO/Kgl7B38BAJ9q6VJdz+h86UujzeylH/L/AF9WbM1zRvTj4UK38uiuIy7w+JWl/wDYWaR/icXjY/KaJuJHssch8V6OxfFkYoYjBy/rtdEfhpr5pqa5TNrouOXu5Y/O16qvqbo5jSKIseBF/ehhGnSCW+basWbNWD4rTWY/icN1Pmwx/QhEZP70kjQPgfYV4Y2XPdIJxDLPO36mss86ijHauHQENHjqTX4Mn/kje+SPm/sZbiLN8FgoZTGQJKFuJ1kvPqB5dbnuIs7mw1p5bX7cDcRHHYcyOAD2vLHVyJABBFnawR77WoO4WjxRGudzo2k01rXPe5ziNT38iXONW4jSBQ2AW78K5FHhI3sa1rQ5+oAO1baWtBcaHeOmzQ2ut+azFzct+D05l0WHRdMN53d/t+/cu/teaREXY+WEREAREQBERAEREAREQBFKIQhFKICEUogIRSiAhFKICFguJ+GocUA5sj4MQ0UyZnOrvS8cns8jyO4WeRAaRlmUcbxPDDPl5i1Aul7CQyFoN1pGlu+49bbmN1d4zKuJZH6i/CCtmkdrsL2NePv962xFGrOmPJo7E/irNayfIMyY7VNiAQCDphaWB1GxqJ71eLbPhZWZxWBtpETuxfdhzWNO92bae669wb335g7q8RRRSLLNKTTdfJJLySoxOIhzoV2b8M4VuZI3tN+Wl1UrdzOKNXPAubXPTO034VZBHnfuWeRNJVmarZeSML9FzksJ1YQS3t9VI5te0vBv3L0w+WYtwIxExfdd2NvZtHOxt3iD5nossiaUR5pVSSXyXryWOW5VgYNXZMDS71nWS53OrJ3IFmgr1SiqVcGJTlJ3J2yEUoqZIRSiAhFKICEUogIRSiAhFKIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiA//2Q==" alt="Sneaker Collection">
+                    <div class="slide-content">
+                        <h1>BỘ SƯU TẬP JORDAN 2024</h1>
+                        <p>Những mẫu giày Jordan mới nhất với công nghệ tiên tiến</p>
+                        <button class="btn-primary" onclick="filterCat('Jordan')">XEM NGAY</buttonNike Model >
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1920&q=80" alt="Summer Sale">
+                    <div class="slide-content">
+                        <h1>SALE HÈ 2024 - GIẢM ĐẾN 50%</h1>
+                        <p>Hơn 1000 sản phẩm đang giảm giá cực sốc</p>
+                        <button class="btn-primary" onclick="filterSale()">MUA NGAY</button>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1920&q=80" alt="New Arrivals">
+                    <div class="slide-content">
+                        <h1>SẢN PHẨM MỚI VỀ</h1>
+                        <p>Cập nhật những mẫu giày mới nhất từ các hãng</p>
+                        <button class="btn-primary" onclick="goHome()">KHÁM PHÁ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Danh Mục Sản Phẩm</h2>
+                </div>
+                <div class="categories">
+                    <div class="category-card" onclick="filterCat('Nike')">
+                        <i class="fab fa-nike category-icon"></i>
+                        <div class="category-name">Nike</div>
+                        <div class="category-count">125 sản phẩm</div>
+                    </div>
+                    <div class="category-card" onclick="filterCat('Adidas')">
+                        <i class="fab fa-adidas category-icon"></i>
+                        <div class="category-name">Adidas</div>
+                        <div class="category-count">98 sản phẩm</div>
+                    </div>
+                    <div class="category-card" onclick="filterCat('Jordan')">
+                        <i class="fas fa-basketball-ball category-icon"></i>
+                        <div class="category-name">Jordan</div>
+                        <div class="category-count">45 sản phẩm</div>
+                    </div>
+                    <div class="category-card" onclick="filterCat('MLB')">
+                        <i class="fas fa-baseball-ball category-icon"></i>
+                        <div class="category-name">MLB</div>
+                        <div class="category-count">67 sản phẩm</div>
+                    </div>
+                    <div class="category-card" onclick="filterCat('New Balance')">
+                        <i class="fas fa-balance-scale category-icon"></i>
+                        <div class="category-name">New Balance</div>
+                        <div class="category-count">54 sản phẩm</div>
+                    </div>
+                    <div class="category-card" onclick="filterCat('Other')">
+                        <i class="fas fa-shoe-prints category-icon"></i>
+                        <div class="category-name">Thương hiệu khác</div>
+                        <div class="category-count">89 sản phẩm</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Products -->
+            <div class="container" id="shop-area">
+                <div class="section-header">
+                    <h2 class="section-title" id="list-title">Sản Phẩm Nổi Bật</h2>
+                    <div class="filters-bar">
+                        <div class="filter-group">
+                            <label>Sắp xếp:</label>
+                            <select class="filter-select" onchange="sortProducts(this.value)">
+                                <option value="newest">Mới nhất</option>
+                                <option value="price-asc">Giá thấp đến cao</option>
+                                <option value="price-desc">Giá cao đến thấp</option>
+                                <option value="name">Tên A-Z</option>
+                                <option value="popular">Phổ biến</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Khoảng giá:</label>
+                            <select class="filter-select" onchange="filterPrice(this.value)">
+                                <option value="all">Tất cả</option>
+                                <option value="0-2">Dưới 2 triệu</option>
+                                <option value="2-5">2 - 5 triệu</option>
+                                <option value="5-10">5 - 10 triệu</option>
+                                <option value="10-999">Trên 10 triệu</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Hiển thị:</label>
+                            <select class="filter-select" onchange="changeView(this.value)">
+                                <option value="grid">Dạng lưới</option>
+                                <option value="list">Dạng danh sách</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-grid" id="grid"></div>
+                <div id="pagination" class="pagination" style="display:flex; justify-content:center; gap:10px; margin:40px 0"></div>
+            </div>
+
+            <!-- Brands -->
+            <div class="container" style="margin: 60px 0;">
+                <div class="section-header">
+                    <h2 class="section-title">Thương Hiệu Đối Tác</h2>
+                </div>
+                <div style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 30px; padding: 30px; background: white; border-radius: var(--radius);">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/04/Nike-Logo.png" height="40" alt="Nike">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/04/Adidas-Logo.png" height="40" alt="Adidas">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/04/Air-Jordan-Logo.png" height="40" alt="Jordan">
+                    <img src="https://logos-world.net/wp-content/uploads/2020/09/New-Balance-Logo.png" height="40" alt="New Balance">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR6-TRKNOj4Zzql46BnXcatIwIFmWfufw9Dg&s" height="30" alt="MLB">
+                    <img src="https://1000logos.net/wp-content/uploads/2021/04/Converse-logo.png" height="40" alt="Converse">
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Detail View -->
+        <div id="product-view">
+            <div class="breadcrumb">
+                <div class="container">
+                    <a onclick="goHome()">Trang chủ</a> / 
+                    <span id="product-category">Danh mục</span> / 
+                    <span id="product-name-bc">Sản phẩm</span>
+                </div>
+            </div>
+            <div class="container">
+                <div class="product-detail" id="product-detail"></div>
+            </div>
+        </div>
+
+        <!-- Page Viewer -->
+        <div id="page-view">
+            <div class="breadcrumb">
+                <div class="container">Trang chủ / <span id="bc-title">Trang</span></div>
+            </div>
+            <div class="container">
+                <div class="page-content" id="page-body"></div>
+            </div>
+        </div>
+
+        <!-- Checkout View -->
+        <div id="checkout-view" style="display: none; padding: 40px 0;">
+            <div class="container">
+                <div class="checkout-steps">
+                    <div class="step active" id="step1">
+                        <div class="step-number">1</div>
+                        <div>Thông tin giao hàng</div>
+                    </div>
+                    <div class="step" id="step2">
+                        <div class="step-number">2</div>
+                        <div>Thanh toán</div>
+                    </div>
+                    <div class="step" id="step3">
+                        <div class="step-number">3</div>
+                        <div>Xác nhận đơn hàng</div>
+                    </div>
+                </div>
+                
+                <div id="checkout-content">
+                    <!-- Step 1: Shipping Info -->
+                    <div id="checkout-step1">
+                        <h2 style="margin-bottom: 30px;">Thông Tin Giao Hàng</h2>
+                        <form id="shipping-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Họ và tên *</label>
+                                    <input type="text" id="ck-name" required placeholder="Nhập họ tên">
+                                </div>
+                                <div class="form-group">
+                                    <label>Số điện thoại *</label>
+                                    <input type="tel" id="ck-phone" required placeholder="Nhập số điện thoại">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" id="ck-email" required placeholder="email@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Tỉnh/Thành phố *</label>
+                                <select id="ck-province" required onchange="loadDistricts()">
+                                    <option value="">Chọn tỉnh/thành phố</option>
+                                </select>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Quận/Huyện *</label>
+                                    <select id="ck-district" required onchange="loadWards()">
+                                        <option value="">Chọn quận/huyện</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Phường/Xã *</label>
+                                    <select id="ck-ward" required>
+                                        <option value="">Chọn phường/xã</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Địa chỉ cụ thể *</label>
+                                <input type="text" id="ck-address" required placeholder="Số nhà, đường, tòa nhà...">
+                            </div>
+                            <div class="form-group">
+                                <label>Ghi chú đơn hàng</label>
+                                <textarea id="ck-note" rows="3" placeholder="Ghi chú về đơn hàng..."></textarea>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; margin-top: 30px;">
+                                <button type="button" class="btn-secondary" onclick="goHome()">TIẾP TỤC MUA SẮM</button>
+                                <button type="button" class="btn-primary" onclick="nextStep(2)">TIẾP TỤC THANH TOÁN</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Step 2: Payment -->
+                    <div id="checkout-step2" style="display: none;">
+                        <h2 style="margin-bottom: 30px;">Phương Thức Thanh Toán</h2>
+                        <div class="payment-opt">
+                            <div class="p-method active" onclick="setPayment('cod')">
+                                <i class="fas fa-truck"></i>
+                                <span>Thanh toán khi nhận hàng (COD)</span>
+                            </div>
+                            <div class="p-method" onclick="setPayment('banking')">
+                                <i class="fas fa-university"></i>
+                                <span>Chuyển khoản ngân hàng</span>
+                            </div>
+                            <div class="p-method" onclick="setPayment('momo')">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <span>Ví MoMo</span>
+                            </div>
+                            <div class="p-method" onclick="setPayment('zalopay')">
+                                <i class="fas fa-qrcode"></i>
+                                <span>ZaloPay</span>
+                            </div>
+                        </div>
+                        
+                        <div class="order-summary">
+                            <h3 style="margin-bottom: 20px;">Tóm Tắt Đơn Hàng</h3>
+                            <div class="order-row">
+                                <span>Tạm tính:</span>
+                                <span id="order-subtotal">0đ</span>
+                            </div>
+                            <div class="order-row">
+                                <span>Phí vận chuyển:</span>
+                                <span id="order-shipping">30,000đ</span>
+                            </div>
+                            <div class="order-row">
+                                <span>Giảm giá:</span>
+                                <span id="order-discount">-0đ</span>
+                            </div>
+                            <div class="order-row total">
+                                <span>Tổng cộng:</span>
+                                <span id="order-total">0đ</span>
+                            </div>
+                        </div>
+                        
+                        <div style="display: flex; justify-content: space-between; margin-top: 30px;">
+                            <button type="button" class="btn-secondary" onclick="prevStep(1)">QUAY LẠI</button>
+                            <button type="button" class="btn-primary" onclick="nextStep(3)">TIẾP TỤC</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Confirmation -->
+                    <div id="checkout-step3" style="display: none;">
+                        <h2 style="margin-bottom: 30px;">Xác Nhận Đơn Hàng</h2>
+                        <div class="order-summary">
+                            <h3>Thông Tin Đơn Hàng</h3>
+                            <div id="order-confirmation"></div>
+                        </div>
+                        
+                        <div style="text-align: center; margin: 40px 0;">
+                            <button class="btn-primary" onclick="placeOrder()">
+                                <i class="fas fa-check-circle"></i> XÁC NHẬN ĐẶT HÀNG
+                            </button>
+                            <p style="margin-top: 15px; color: #666; font-size: 0.9rem;">
+                                Bằng cách nhấn "Xác nhận đặt hàng", bạn đồng ý với <a onclick="loadPage('terms')" style="color: var(--accent-red);">Điều khoản dịch vụ</a> của chúng tôi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="f-grid">
+                <div class="f-col">
+                    <h3>BEYONEDER-</h3>
+                    <div class="f-info">
+                        <p>Chuyên cung cấp giày sneaker chính hãng từ các thương hiệu hàng đầu thế giới. Cam kết chất lượng và uy tín hàng đầu Việt Nam.</p>
+                    </div>
+                    <ul class="f-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> <span>123 Đường ABC, Thủ Dầu Một, Bình Dương</span></li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:0909567891" style="color:var(--accent-red); font-weight:bold">0909 567 891</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:contact@beyoneder.com">contact@beyoneder.com</a></li>
+                        <li><i class="fas fa-clock"></i> <span>8:00 - 22:00 (T2 - CN)</span></li>
+                    </ul>
+                    <div class="social-links" style="display: flex; gap: 15px; margin-top: 20px;">
+                        <a href="#" style="font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="font-size: 1.2rem;"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" style="font-size: 1.2rem;"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="f-col">
+                    <h3>CHÍNH SÁCH</h3>
+                    <ul class="f-links">
+                        <li><a onclick="loadPage('security')">Chính sách bảo mật</a></li>
+                        <li><a onclick="loadPage('payment')">Chính sách thanh toán</a></li>
+                        <li><a onclick="loadPage('shipping')">Chính sách vận chuyển</a></li>
+                        <li><a onclick="loadPage('return')">Chính sách đổi trả</a></li>
+                        <li><a onclick="loadPage('warranty')">Chính sách bảo hành</a></li>
+                        <li><a onclick="loadPage('membership')">Chính sách thành viên</a></li>
+                    </ul>
+                </div>
+                <div class="f-col">
+                    <h3>HỖ TRỢ KHÁCH HÀNG</h3>
+                    <ul class="f-links">
+                        <li><a onclick="loadPage('guide-buy')">Hướng dẫn mua hàng</a></li>
+                        <li><a onclick="loadPage('guide-order')">Hướng dẫn đặt hàng</a></li>
+                        <li><a onclick="loadPage('size-guide')">Hướng dẫn chọn size</a></li>
+                        <li><a onclick="loadPage('faq')">Câu hỏi thường gặp</a></li>
+                        <li><a onclick="loadPage('contact')">Liên hệ & Góp ý</a></li>
+                        <li><a onclick="loadPage('tracking')">Tra cứu đơn hàng</a></li>
+                    </ul>
+                </div>
+                <div class="f-col">
+                    <h3>ĐĂNG KÝ NHẬN TIN</h3>
+                    <p>Nhận thông tin khuyến mãi và sản phẩm mới nhất từ Beyoneder</p>
+                    <div class="f-newsletter">
+                        <div class="newsletter-input">
+                            <input type="email" placeholder="Email của bạn">
+                            <button><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                    <div style="margin-top: 30px;">
+                        <img src="http://online.gov.vn/Content/EndUser/LogoCCDVSaleNoti/logoSaleNoti.png" width="150" style="opacity:0.9; margin-bottom: 10px;">
+                        <p style="font-size: 0.85rem; color: #999;">Website đã đăng ký với Bộ Công Thương</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <div class="payment-method">COD</div>
+                    <div class="payment-method">VISA</div>
+                    <div class="payment-method">MOMO</div>
+                    <div class="payment-method">ZALO</div>
+                    <div class="payment-method">VNPAY</div>
+                </div>
+                <p>© 2024 BEYONEDER-. All rights reserved.</p>
+                <p>Giấy chứng nhận ĐKKD số: 0123456789 do Sở KHĐT Tp. Hồ Chí Minh cấp ngày 01/01/2017</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-bar" id="cart-bar">
+        <div class="cart-head">
+            <h3>Giỏ Hàng (<span id="c-num">0</span>)</h3>
+            <i class="fas fa-times" onclick="toggleCart()" style="cursor:pointer; font-size:1.5rem; color:#999"></i>
+        </div>
+        <div class="cart-list" id="c-list"></div>
+        
+        <div class="cart-coupon">
+            <label style="display: block; margin-bottom: 10px; font-weight: 600;">Mã giảm giá</label>
+            <div class="coupon-input">
+                <input type="text" id="coupon-code" placeholder="Nhập mã giảm giá">
+                <button class="btn-outline" onclick="applyCoupon()">ÁP DỤNG</button>
+            </div>
+        </div>
+        
+        <div class="cart-total">
+            <span>Tổng cộng:</span><span id="c-total" style="color:var(--accent-red)">0đ</span>
+        </div>
+        <button class="btn-primary" style="width:100%; margin-bottom: 15px;" onclick="goToCheckout()">THANH TOÁN NGAY</button>
+        <button class="btn-secondary" style="width:100%" onclick="toggleCart()">TIẾP TỤC MUA SẮM</button>
+    </div>
+
+    <!-- Wishlist Sidebar -->
+    <div class="cart-bar" id="wishlist-bar" style="width: 400px;">
+        <div class="cart-head">
+            <h3>Sản Phẩm Yêu Thích (<span id="w-num">0</span>)</h3>
+            <i class="fas fa-times" onclick="toggleWishlist()" style="cursor:pointer; font-size:1.5rem; color:#999"></i>
+        </div>
+        <div class="cart-list" id="w-list"></div>
+        <button class="btn-primary" style="width:100%" onclick="goHome()">TIẾP TỤC MUA SẮM</button>
+    </div>
+
+    <!-- Auth Modal -->
+    <div class="modal" id="auth-modal">
+        <i class="fas fa-times close-modal" onclick="closeAll()"></i>
+        <div class="auth-tabs">
+            <div class="auth-tab active" onclick="switchAuthTab('login')">Đăng Nhập</div>
+            <div class="auth-tab" onclick="switchAuthTab('register')">Đăng Ký</div>
+        </div>
+        
+        <div id="login-form">
+            <div class="modal-title">Đăng Nhập Tài Khoản</div>
+            <form onsubmit="event.preventDefault(); login()">
+                <div class="form-group">
+                    <label>Email / Số điện thoại</label>
+                    <input type="text" id="login-email" required placeholder="admin@beyoneder.com">
+                </div>
+                <div class="form-group">
+                    <label>Mật khẩu</label>
+                    <input type="password" id="login-pass" required placeholder="******">
+                    <div style="text-align: right; margin-top: 5px;">
+                        <a style="font-size: 0.85rem; color: var(--accent-red);" onclick="openForgotPassword()">Quên mật khẩu?</a>
+                    </div>
+                </div>
+                <button class="btn-primary" style="width:100%; margin-top:10px">ĐĂNG NHẬP</button>
+            </form>
+            <p style="text-align:center; margin-top:20px; font-size:0.9rem; color:#666">
+                Chưa có tài khoản? <a style="color:var(--accent-red); font-weight:600; cursor:pointer" onclick="switchAuthTab('register')">Đăng ký ngay</a>
+            </p>
+        </div>
+        
+        <div id="register-form" style="display: none;">
+            <div class="modal-title">Đăng Ký Tài Khoản</div>
+            <form onsubmit="event.preventDefault(); register()">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Họ và tên *</label>
+                        <input type="text" id="reg-name" required placeholder="Nhập họ tên">
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại *</label>
+                        <input type="tel" id="reg-phone" required placeholder="Nhập số điện thoại">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="reg-email" required placeholder="email@example.com">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Mật khẩu *</label>
+                        <input type="password" id="reg-pass" required placeholder="******">
+                    </div>
+                    <div class="form-group">
+                        <label>Xác nhận mật khẩu *</label>
+                        <input type="password" id="reg-pass2" required placeholder="******">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label style="font-weight: normal; font-size: 0.9rem;">
+                        <input type="checkbox" id="reg-terms" required style="margin-right: 8px;">
+                        Tôi đồng ý với <a onclick="loadPage('terms')" style="color: var(--accent-red);">Điều khoản dịch vụ</a> và <a onclick="loadPage('privacy')" style="color: var(--accent-red);">Chính sách bảo mật</a>
+                    </label>
+                </div>
+                <button class="btn-primary" style="width:100%; margin-top:10px">ĐĂNG KÝ TÀI KHOẢN</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Forgot Password Modal -->
+    <div class="modal" id="forgot-modal">
+        <i class="fas fa-times close-modal" onclick="closeAll()"></i>
+        <div class="modal-title">Quên Mật Khẩu</div>
+        <form onsubmit="event.preventDefault(); resetPassword()">
+            <div class="form-group">
+                <label>Email đăng ký</label>
+                <input type="email" id="reset-email" required placeholder="email@example.com">
+            </div>
+            <button class="btn-primary" style="width:100%; margin-top:10px">GỬI YÊU CẦU</button>
+        </form>
+        <p style="text-align:center; margin-top:20px; font-size:0.9rem; color:#666">
+            <a style="color:var(--accent-red); font-weight:600; cursor:pointer" onclick="switchAuthTab('login')">Quay lại đăng nhập</a>
+        </p>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickview-modal" style="max-width: 900px;">
+        <i class="fas fa-times close-modal" onclick="closeAll()"></i>
+        <div id="quickview-content"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast"></div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <script>
+        // ================= 1. INITIALIZATION =================
+        document.addEventListener('DOMContentLoaded', function() {
+            initApp();
+        });
+        
+        // ================= 2. DATA MODELS =================
+        const products = [
+            { id: 1, name: "Nike Air Jordan 1 Retro High OG", category: "Nike", brand: "Jordan", price: 4500000, salePrice: 4050000, img: "https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?w=800", imgs: [
+                "https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?w=800",
+                "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800",
+                "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800"
+            ], description: "Air Jordan 1 Retro High OG với thiết kế cổ điển, chất liệu da cao cấp, đế giày chống trượt.", rating: 4.8, reviewCount: 125, stock: 15, tags: ["new", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45], colors: ["Black/White", "Red/White", "Blue/White"] },
+            
+            { id: 2, name: "Adidas Yeezy Boost 350 V2", category: "Adidas", brand: "Yeezy", price: 5200000, salePrice: 4680000, img: "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800", imgs: [
+                "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800",
+                "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800"
+            ], description: "Yeezy Boost 350 V2 với công nghệ Boost độc quyền, êm ái và nhẹ nhàng.", rating: 4.9, reviewCount: 89, stock: 8, tags: ["sale", "popular"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["Beluga", "Zebra", "Black"] },
+            
+            { id: 3, name: "Nike Air Max 90 Essential", category: "Nike", brand: "Nike", price: 3100000, salePrice: null, img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800", imgs: [
+                "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+            ], description: "Air Max 90 với đế Air huyền thoại, thiết kế thể thao cổ điển.", rating: 4.5, reviewCount: 67, stock: 25, tags: ["popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44], colors: ["White/Red", "Black/Gray", "Blue/White"] },
+            
+            { id: 4, name: "MLB Big Ball Chunky New York", category: "MLB", brand: "MLB", price: 2800000, salePrice: 2240000, img: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800", imgs: [
+                "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800"
+            ], description: "Giày MLB Chunky với thiết kế đế dày, logo New York Yankees nổi bật.", rating: 4.3, reviewCount: 42, stock: 12, tags: ["sale"], sizes: [36, 37, 38, 39, 40, 41], colors: ["Black", "White", "Navy"] },
+            
+            { id: 5, name: "New Balance 550 White/Green", category: "New Balance", brand: "New Balance", price: 3500000, salePrice: null, img: "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800", imgs: [
+                "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800"
+            ], description: "New Balance 550 phiên bản màu trắng/xanh lá, phong cách vintage basketball.", rating: 4.6, reviewCount: 56, stock: 18, tags: ["new"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["White/Green", "White/Red", "Black/White"] },
+            
+            { id: 6, name: "Vans Old Skool Classic Black", category: "Vans", brand: "Vans", price: 1650000, salePrice: 1400000, img: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800", imgs: [
+                "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800"
+            ], description: "Vans Old Skool với thiết kế cổ điển, phù hợp với mọi phong cách.", rating: 4.7, reviewCount: 203, stock: 32, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Checkerboard"] },
+            
+            { id: 7, name: "Nike Dunk Low Retro", category: "Nike", brand: "Nike", price: 3200000, salePrice: 2880000, img: "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800", imgs: [
+                "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800"
+            ], description: "Dunk Low Retro với thiết kế đơn giản nhưng đầy phong cách.", rating: 4.4, reviewCount: 78, stock: 10, tags: ["sale"], sizes: [38, 39, 40, 41, 42], colors: ["Black/White", "Gray/Orange", "Green/White"] },
+            
+            { id: 8, name: "Adidas Superstar Foundation", category: "Adidas", brand: "Adidas", price: 2100000, salePrice: null, img: "data:image/jpeg;base64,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", imgs: [
+                "https://images.unsplash.com/photo-1527010154944-f2241763d806?w=800"
+            ], description: "Adidas Superstar với thiết kế shell toe huyền thoại.", rating: 4.5, reviewCount: 145, stock: 28, tags: [], sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44], colors: ["White/Black", "Black/White", "Gold/White"] },
+            
+            { id: 9, name: "Converse Chuck Taylor All Star", category: "Other", brand: "Converse", price: 1500000, salePrice: 1350000, img: "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+            
+            { id: 10, name: "Jordan 4 Retro Military Black", category: "Jordan", brand: "Jordan", price: 6500000, salePrice: null, img: "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800", imgs: [
+                "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800"
+            ], description: "Jordan 4 Retro với phối màu Military Black sang trọng.", rating: 4.9, reviewCount: 54, stock: 5, tags: ["new", "limited"], sizes: [40, 41, 42, 43, 44], colors: ["Military Black"] },
+            
+            { id: 11, name: "Nike Air Force 1 '07", category: "Nike", brand: "Nike", price: 2700000, salePrice: 2295000, img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800", imgs: [
+                "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800"
+            ], description: "Air Force 1 với thiết kế cổ điển, chất liệu da trơn cao cấp.", rating: 4.8, reviewCount: 189, stock: 22, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45], colors: ["White", "Black", "Triple White"] },
+            
+            { id: 12, name: "Puma RS-X Reinvention", category: "Other", brand: "Puma", price: 2200000, salePrice: 1980000, img: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800", imgs: [
+                "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800"
+            ], description: "Puma RS-X với thiết kế futuristic, đế giày công nghệ RS.", rating: 4.3, reviewCount: 47, stock: 16, tags: ["sale"], sizes: [37, 38, 39, 40, 41, 42], colors: ["Black/Red", "White/Blue", "Gray/Orange"] },
+            
+            { id: 13, name: "MLB - Giày sneakers unisex cổ thấp Trophy Runners", category: "MLB", brand: "MLB", price: 3500000, salePrice: 2800000, img: "https://cdn.hstatic.net/products/200000642007/50bgs_3arnr025n_2_0e71921244b148df833957a995028c07_d4461e7858c7464cad02cfb7fdd08f7c_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800"
+            ], description: "Giày MLB Chunky với thiết kế đế dày, logo New York Yankees nổi bật.", rating: 4.3, reviewCount: 42, stock: 12, tags: ["sale"], sizes: [36, 37, 38, 39, 40, 41], colors: ["Black", "White", "Navy"] },
+            { id: 14, name: "MLB - Giày sneakers unisex cổ thấp Pastry Runner Vintage", category: "MLB", brand: "MLB", price: 4390000, salePrice: 3990000, img: "https://cdn.hstatic.net/products/200000642007/50whs_3arnp025n_2_154337d978054554bb4b6b74ea8ac577_bcdf3804653b4312afd40445c59a7e32_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800"
+            ], description: "Giày MLB Chunky với thiết kế đế dày, logo New York Yankees nổi bật.", rating: 4.3, reviewCount: 42, stock: 12, tags: ["sale"], sizes: [36, 37, 38, 39, 40, 41], colors: ["Black", "White", "Navy"] },
+            { id: 15, name: "MLB - Giày sneakers unisex cổ thấp New York Yankees", category: "MLB", brand: "MLB", price: 4390000,img: "https://cdn.hstatic.net/products/200000642007/50vos_3ashcc35n_3_c90ebf5a63b144a99ac101fdddc049f5_66db9308f3b341529b23e9edd65d8508_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800"
+            ], description: "Giày MLB Chunky với thiết kế đế dày, logo New York Yankees nổi bật.", rating: 4.3, reviewCount: 42, stock: 12, tags: ["sale"], sizes: [36, 37, 38, 39, 40, 41], colors: ["Black", "White", "Navy"] },
+            { id: 16, name: "MLB - Giày sneakers unisex cổ thấp Chunky Liner Embo Monogram", category: "MLB", brand: "MLB", price: 4590000,img: "https://cdn.hstatic.net/products/200000642007/50cgs_3asxe035n_2_0ccecdfa326e4a039e4b9c8a9f31228b_cc082ba2bb3540fa933a0ce6cd875df1_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800"
+            ], description: "Giày MLB Chunky với thiết kế đế dày, logo New York Yankees nổi bật.", rating: 4.3, reviewCount: 42, stock: 12, tags: ["sale"], sizes: [36, 37, 38, 39, 40, 41], colors: ["Black", "White", "Navy"] },
+            { id: 17, name: "MLB - Giày sneakers unisex cổ thấp Champ Chunky Vintage", category: "MLB", brand: "MLB", price: 4400000,  img: "https://cdn.hstatic.net/products/200000642007/07sis_3ashcc25n_2_789cc6177ab544738033feddcef2cec3_66ff4384a4e34520b6a2ac118831a085_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800"
+            ], description: "Giày MLB Chunky với thiết kế đế dày, logo New York Yankees nổi bật.", rating: 4.3, reviewCount: 42, stock: 12, tags: ["sale"], sizes: [36, 37, 38, 39, 40, 41], colors: ["Black", "White", "Navy"] },
+            { id: 18, name: "MLB - Giày sandals unisex New York Yankees Abrasion", category: "MLB", brand: "MLB", price: 3590000,  img: "https://product.hstatic.net/200000642007/product/50bks_3asdw0153_1_e3aae4051f2d4fa283e3f9d575e7ef65_cb1f14262d9540deaee2307f3950e3c8_master.jpg", imgs: [
+                "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800"
+            ], description: "Giày MLB Chunky với thiết kế đế dày, logo New York Yankees nổi bật.", rating: 4.3, reviewCount: 42, stock: 12, tags: ["sale"], sizes: [36, 37, 38, 39, 40, 41], colors: ["Black", "White", "Navy"] },
+             { id: 19, name: " Nike Revolution 8", category: "Nike", brand: "Nike", price: 1250000, salePrice: 990000, img: "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/b6e5b78b-4f2d-4eda-bd33-51ae6254b285/NIKE+REVOLUTION+8.png", imgs: [
+                "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800"
+            ], description: "Dunk Low Retro với thiết kế đơn giản nhưng đầy phong cách.", rating: 4.4, reviewCount: 78, stock: 10, tags: ["sale"], sizes: [38, 39, 40, 41, 42], colors: ["Black/White", "Gray/Orange", "Green/White"] },
+             { id: 20, name: "Nike Vomero 18", category: "Nike", brand: "Nike", price: 4200000,  img: "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/a9491a50-b801-4769-b953-c82615754396/W+NIKE+VOMERO+18.png", imgs: [
+                "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800"
+            ], description: "Dunk Low Retro với thiết kế đơn giản nhưng đầy phong cách.", rating: 4.4, reviewCount: 78, stock: 10, tags: ["sale"], sizes: [38, 39, 40, 41, 42], colors: ["Black/White", "Gray/Orange", "Green/White"] },
+             { id: 21, name: "Nike Zoom Vomero 5 SE", category: "Nike", brand: "Nike", price: 4999000, salePrice: 3999000, img: "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/158136db-6a4c-48c2-adb5-30b688c038fa/NIKE+ZOOM+VOMERO+5+SE.png", imgs: [
+                "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800"
+            ], description: "Dunk Low Retro với thiết kế đơn giản nhưng đầy phong cách.", rating: 4.4, reviewCount: 78, stock: 10, tags: ["sale"], sizes: [38, 39, 40, 41, 42], colors: ["Black/White", "Gray/Orange", "Green/White"] },
+            { id: 22, name: "Giày Y-3 ADIZERO RC6", category: "Adidas", brand: "Yeezy", price: 5290000,  img: "https://assets.adidas.com/images/e_trim:EAEEEF/c_lpad,w_iw,h_ih/b_rgb:EAEEEF/w_180,f_auto,q_auto,fl_lossy,c_fill,g_auto/734b09577f1c446b9ed5d73b823ec3d5_9366/Giay_Y-3_ADIZERO_RC6_trang_KK3655_00_plp_standard.jpg", imgs: [
+                "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800",
+                "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800"
+            ], description: "Yeezy Boost 350 V2 với công nghệ Boost độc quyền, êm ái và nhẹ nhàng.", rating: 4.9, reviewCount: 89, stock: 8, tags: ["sale", "popular"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["Beluga", "Zebra", "Black"] },
+            { id: 23, name: "Giày Tennis Barricade 14", category: "Adidas", brand: "Yeezy", price: 4200000,  img: "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/042766eb7c8d44c5b63769759e94136d_9366/Giay_Tennis_Barricade_14_trang_JR1763_01_00_standard.jpg", imgs: [
+                "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800",
+                "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800"
+            ], description: "Yeezy Boost 350 V2 với công nghệ Boost độc quyền, êm ái và nhẹ nhàng.", rating: 4.9, reviewCount: 89, stock: 8, tags: ["sale", "popular"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["Beluga", "Zebra", "Black"] },
+            { id: 24, name: "Giày Adizero EVO SL", category: "Adidas", brand: "Yeezy", price: 4000000, img: "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/8a94df95d59e4c63870ec3122d338f3b_9366/Giay_Adizero_EVO_SL_Bac_KI3381_HM1.jpg", imgs: [
+                "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800",
+                "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800"
+            ], description: "Yeezy Boost 350 V2 với công nghệ Boost độc quyền, êm ái và nhẹ nhàng.", rating: 4.9, reviewCount: 89, stock: 8, tags: ["sale", "popular"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["Beluga", "Zebra", "Black"] },
+            { id: 25, name: "Giày Tennis Courtjam Control 3", category: "Adidas", brand: "Yeezy", price: 2200000,  img: "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/2145c9e27f5d4a66bd59e48479a788a1_9366/Giay_Tennis_Courtjam_Control_3_DJen_KI0798_01_00_standard.jpg", imgs: [
+                "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800",
+                "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800"
+            ], description: "Yeezy Boost 350 V2 với công nghệ Boost độc quyền, êm ái và nhẹ nhàng.", rating: 4.9, reviewCount: 89, stock: 8, tags: ["sale", "popular"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["Beluga", "Zebra", "Black"] },
+            { id: 26, name: "Giày Superstar II ", category: "Adidas", brand: "Yeezy", price: 4500000, salePrice: 3990000, img: "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/cfdc3791c46e45c0837613c523641eed_9366/Giay_Superstar_II_KI8564_01_00_standard.jpg", imgs: [
+                "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800",
+                "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800"
+            ], description: "Yeezy Boost 350 V2 với công nghệ Boost độc quyền, êm ái và nhẹ nhàng.", rating: 4.9, reviewCount: 89, stock: 8, tags: ["sale", "popular"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["Beluga", "Zebra", "Black"] },
+             { id: 27, name: "Giày Air Jordan 4 Retro ‘Rare Air’ FV5029-003", category: "Jordan", brand: "Jordan", price: 6500000  , salePrice: 5890000, img: "https://sneakerdaily.vn/wp-content/uploads/2025/07/Giay-Air-Jordan-4-Retro-Rare-Air-FV5029-003.jpg", imgs: [
+                "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800"
+            ], description: "Jordan 4 Retro với phối màu Military Black sang trọng.", rating: 4.9, reviewCount: 54, stock: 5, tags: ["new", "limited"], sizes: [40, 41, 42, 43, 44], colors: ["Military Black"] },
+             { id: 28, name: "Giày Air Jordan 4 RM ‘White Black’ FQ7938-102", category: "Jordan", brand: "Jordan", price: 6500000, salePrice: 5890000, img: "https://sneakerdaily.vn/wp-content/uploads/2025/08/Giay-Air-Jordan-4-RM-White-Black-FQ7938-102.jpg", imgs: [
+                "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800"
+            ], description: "Jordan 4 Retro với phối màu Military Black sang trọng.", rating: 4.9, reviewCount: 54, stock: 5, tags: ["new", "limited"], sizes: [40, 41, 42, 43, 44], colors: ["Military Black"] },
+             { id: 29, name: "Giày Air Jordan 4 Retro ‘White Cement’ 2025 FV5029-100", category: "Jordan", brand: "Jordan", price: 6490000,  img: "https://sneakerdaily.vn/wp-content/uploads/2025/06/Giay-Air-Jordan-4-Retro-White-Cement-2025-FV5029-100.jpg", imgs: [
+                "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800"
+            ], description: "Jordan 4 Retro với phối màu Military Black sang trọng.", rating: 4.9, reviewCount: 54, stock: 5, tags: ["new", "limited"], sizes: [40, 41, 42, 43, 44], colors: ["Military Black"] },
+             { id: 30, name: "Giày Air Jordan 4 RM Bruce Lee FQ7939-007", category: "Jordan", brand: "Jordan", price: 4500000,  img: "https://sneakerdaily.vn/wp-content/uploads/2025/02/Giay-Air-Jordan-4-RM-Bruce-Lee-FQ7939-007.jpg", imgs: [
+                "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800"
+            ], description: "Jordan 4 Retro với phối màu Military Black sang trọng.", rating: 4.9, reviewCount: 54, stock: 5, tags: ["new", "limited"], sizes: [40, 41, 42, 43, 44], colors: ["Military Black"] },
+             { id: 31, name: "Giày Air Jordan 4 RM ‘Diffused Blue Ashen Slate’ FQ7939-101", category: "Jordan", brand: "Jordan", price: 3500000, salePrice: 2890000, img: "https://sneakerdaily.vn/wp-content/uploads/2024/12/Giay-Air-Jordan-4-RM-Diffused-Blue-Ashen-Slate-FQ7939-101.jpg", imgs: [
+                "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800"
+            ], description: "Jordan 4 Retro với phối màu Military Black sang trọng.", rating: 4.9, reviewCount: 54, stock: 5, tags: ["new", "limited"], sizes: [40, 41, 42, 43, 44], colors: ["Military Black"] },
+             { id: 32, name: "Giày Air Jordan 4 RM ‘Black Cat’ FQ7939-004", category: "Jordan", brand: "Jordan", price: 5000000, salePrice: 3990000, img: "https://sneakerdaily.vn/wp-content/uploads/2024/12/Giay-Air-Jordan-4-RM-Black-Cat-FQ7939-004.jpg", imgs: [
+                "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800"
+            ], description: "Jordan 4 Retro với phối màu Military Black sang trọng.", rating: 4.9, reviewCount: 54, stock: 5, tags: ["new", "limited"], sizes: [40, 41, 42, 43, 44], colors: ["Military Black"] },
+            { id: 33, name: "Giày sneakers unisex cổ thấp 1906R", category: "New Balance", brand: "New Balance", price: 4500000, salePrice: 4000000, img: "https://product.hstatic.net/1000284478/product/12w_u1906rne_2_c086ed36797f41d68253f2c50d8cb4ec_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800"
+            ], description: "New Balance 550 phiên bản màu trắng/xanh lá, phong cách vintage basketball.", rating: 4.6, reviewCount: 56, stock: 18, tags: ["new"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["White/Green", "White/Red", "Black/White"] },
+            { id: 34, name: "Giày sneakers unisex cổ thấp 2002R", category: "New Balance", brand: "New Balance", price: 3900000, salePrice: 3500000, img: "https://cdn.hstatic.net/products/1000284478/005_u2002ra_2_578632cb783b443382af04efb79ff980_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800"
+            ], description: "New Balance 550 phiên bản màu trắng/xanh lá, phong cách vintage basketball.", rating: 4.6, reviewCount: 56, stock: 18, tags: ["new"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["White/Green", "White/Red", "Black/White"] },
+            { id: 35, name: "Giày chạy bộ nữ Fresh Foam 520 V9", category: "New Balance", brand: "New Balance", price: 2500000, salePrice: 2350000, img: "https://cdn.hstatic.net/products/1000284478/00w_w520cw9_2_7df71cc663d84feebb3451b15672129a_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800"
+            ], description: "New Balance 550 phiên bản màu trắng/xanh lá, phong cách vintage basketball.", rating: 4.6, reviewCount: 56, stock: 18, tags: ["new"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["White/Green", "White/Red", "Black/White"] },
+            { id: 36, name: "Giày sneakers unisex cổ thấp 740", category: "New Balance", brand: "New Balance", price: 2890000,  img: "https://product.hstatic.net/1000284478/product/12w_u740st2_2_631bc7d80fdd4e74abca95d0a4cb3342_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800"
+            ], description: "New Balance 550 phiên bản màu trắng/xanh lá, phong cách vintage basketball.", rating: 4.6, reviewCount: 56, stock: 18, tags: ["new"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["White/Green", "White/Red", "Black/White"] },
+            { id: 36, name: "Giày sneakers unisex cổ thấp 327", category: "New Balance", brand: "New Balance", price: 3000000,  img: "https://cdn.hstatic.net/products/1000284478/018_u327wkn_2_a78e5709c83b495fa293f6c64d8a3ffa_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800"
+            ], description: "New Balance 550 phiên bản màu trắng/xanh lá, phong cách vintage basketball.", rating: 4.6, reviewCount: 56, stock: 18, tags: ["new"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["White/Green", "White/Red", "Black/White"] },
+            { id: 37, name: "Giày sneakers unisex cổ thấp 574", category: "New Balance", brand: "New Balance", price: 2699000,  img: "https://cdn.hstatic.net/products/1000284478/12w_u574spr_2_175fdd4711414b9684ed959ace705474_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800"
+            ], description: "New Balance 550 phiên bản màu trắng/xanh lá, phong cách vintage basketball.", rating: 4.6, reviewCount: 56, stock: 18, tags: ["new"], sizes: [37, 38, 39, 40, 41, 42, 43], colors: ["White/Green", "White/Red", "Black/White"] },
+             { id: 38, name: "Giày Thể Thao Biti's Nam Màu Xanh Nhớt BSM004700XNH", category: "Other", brand: " ", price: 750000,  img: "https://cdn.hstatic.net/products/1000230642/bsm004700xnh__6__fcd1b63844034a12962adc3f523abf07_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 39, name: "Giày Thể Thao Biti's Nam Màu Xám BSM004700XAM", category: "Other", brand: " ", price: 760000,  img: "https://cdn.hstatic.net/products/1000230642/bsm004700xam__6__26a82b139cbf4d1daedfaf946909c5e5_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 40, name: "Giày Thể Thao Biti's Nam Soulmate Màu Trắng BSM004400TRGr", category: "Other", brand: " ", price: 545000, salePrice: 499000, img: "https://cdn.hstatic.net/products/1000230642/bsm004400trg__3__c00dde7847eb4f138116711d8ab94483_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 41, name: "Giày Thể Thao Biti's Nam Soulmate Màu Đen BSM004400DEN", category: "Other", brand: " ", price: 545000, salePrice: 499000, img: "https://cdn.hstatic.net/products/1000230642/bsm004400den__3__15d4fe21716e4b2fb266e3a1ed5e2056_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 42, name: "Giày Thể Thao Biti's Nam Màu Đen BSM004300DEN", category: "Other", brand: " ", price: 500000,  img: "https://product.hstatic.net/1000230642/product/bsm004300den__4__1ac688e688594f7d8d063201ffd6b242_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 43, name: "Giày Thể Thao Eva Biti's Nam Màu Đen BSM002901DEN", category: "Other", brand: " ", price: 300000,  img: "https://product.hstatic.net/1000230642/product/bsm002901den__2__d4e54df361fe4c4f91a533d961033a27_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 44, name: "Giày Thể Thao Biti's Nam BSM000900", category: "Other", brand: " ", price: 659000, salePrice: 450000, img: "https://product.hstatic.net/1000230642/product/bsm000900den__5__5d3f697a164c4c8bbe91809dfa5f0568_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 45, name: "Giày Thể Thao Biti's Basic Nam BSM000600", category: "Other", brand: "", price: 384000, salePrice: 350000, img: "https://product.hstatic.net/1000230642/product/bsm000600trg__4__94266f8069ff4ac49686105f0b2bdd2c_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 47, name: "Giày Thể Thao Biti's Nam DSM074500", category: "Other", brand: " ", price: 500000, salePrice: 450000, img: "https://product.hstatic.net/1000230642/product/giay-the-thao-nam-biti-s-dsm074500den-den-drrjc-color-den_2edf9b98391b41959398ecf3c102bb89_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+             { id: 48, name: "Giày Thể Thao Biti's Nam Màu Xám BSM004000XAM", category: "Other", brand: " ", price: 500000, salePrice: 373400, img: "https://product.hstatic.net/1000230642/product/bsm004000xam__5__247e2ae7504b4e0d8f8704880be8fd32_large.jpg", imgs: [
+                "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800"
+            ], description: "Converse Chuck 70 với chất liệu vải canvas bền bỉ.", rating: 4.6, reviewCount: 312, stock: 45, tags: ["sale", "popular"], sizes: [36, 37, 38, 39, 40, 41, 42, 43], colors: ["Black", "White", "Red", "Blue"] },
+            
+        ];
+
+
+
+        // Pages data
+        const pages = {
+            'about': { 
+                title: 'Về Chúng Tôi', 
+                content: `
+                    <h1>Về BEYONEDER</h1>
+                    <p><b>Beyoneder</b> được thành lập từ năm 2017, là điểm đến tin cậy cho cộng đồng sneakerhead Việt Nam. Với phương châm "Chính hãng - Chất lượng - Uy tín", chúng tôi cam kết mang đến những sản phẩm sneaker authentic 100% với giá cả cạnh tranh nhất thị trường.</p>
+                    
+                    <img src="https://images.unsplash.com/photo-1556906781-9a412961d289?w=800" style="width:100%;border-radius:8px;margin:20px 0">
+                    
+                    <h3>Tầm nhìn</h3>
+                    <p>Trở thành cửa hàng sneaker hàng đầu Việt Nam, cung cấp đa dạng các sản phẩm từ các thương hiệu nổi tiếng thế giới với trải nghiệm mua sắm tốt nhất.</p>
+                    
+                    <h3>Sứ mệnh</h3>
+                    <p>Mang đến cho khách hàng những đôi giày chất lượng nhất với dịch vụ chuyên nghiệp, tận tâm. Đồng hành cùng phong cách sống năng động, hiện đại của giới trẻ Việt.</p>
+                    
+                    <h3>Cam kết của chúng tôi</h3>
+                    <ul>
+                        <li><b>100% Authentic:</b> Tất cả sản phẩm đều là hàng chính hãng, có đầy đủ giấy tờ kiểm định.</li>
+                        <li><b>Giá cả cạnh tranh:</b> Giá tốt nhất thị trường với nhiều chương trình khuyến mãi hấp dẫn.</li>
+                        <li><b>Bảo hành 6 tháng:</b> Hỗ trợ bảo hành, sửa chữa sản phẩm trong 6 tháng.</li>
+                        <li><b>Dịch vụ 5 sao:</b> Đội ngũ tư vấn chuyên nghiệp, nhiệt tình.</li>
+                    </ul>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px;">
+                        <div style="text-align: center; padding: 20px; background: #f9f9f9; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-red);">5,000+</div>
+                            <div>Sản phẩm đa dạng</div>
+                        </div>
+                        <div style="text-align: center; padding: 20px; background: #f9f9f9; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-red);">50,000+</div>
+                            <div>Khách hàng hài lòng</div>
+                        </div>
+                        <div style="text-align: center; padding: 20px; background: #f9f9f9; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-red);">7+</div>
+                            <div>Năm kinh nghiệm</div>
+                        </div>
+                        <div style="text-align: center; padding: 20px; background: #f9f9f9; border-radius: 8px;">
+                            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-red);">100%</div>
+                            <div>Sản phẩm chính hãng</div>
+                        </div>
+                    </div>
+                ` 
+            },
+            'contact': { 
+                title: 'Liên Hệ Hỗ Trợ', 
+                content: `
+                    <h1>Liên Hệ Với Beyoneder</h1>
+                    <p>Chúng tôi luôn sẵn sàng hỗ trợ bạn 24/7. Hãy liên hệ với chúng tôi qua các kênh dưới đây:</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin: 40px 0;">
+                        <div style="text-align: center; padding: 30px; background: #f9f9f9; border-radius: 8px;">
+                            <i class="fas fa-phone-alt" style="font-size: 2.5rem; color: var(--accent-red); margin-bottom: 20px;"></i>
+                            <h3>Hotline</h3>
+                            <p style="font-size: 1.5rem; font-weight: 700; color: var(--accent-red);">0909 567 891</p>
+                            <p>8:00 - 22:00 (Thứ 2 - Chủ nhật)</p>
+                        </div>
+                        
+                        <div style="text-align: center; padding: 30px; background: #f9f9f9; border-radius: 8px;">
+                            <i class="fas fa-envelope" style="font-size: 2.5rem; color: var(--accent-red); margin-bottom: 20px;"></i>
+                            <h3>Email</h3>
+                            <p style="font-size: 1.2rem; font-weight: 700;">contact@beyoneder.com</p>
+                            <p>Phản hồi trong vòng 24h</p>
+                        </div>
+                        
+                        <div style="text-align: center; padding: 30px; background: #f9f9f9; border-radius: 8px;">
+                            <i class="fas fa-map-marker-alt" style="font-size: 2.5rem; color: var(--accent-red); margin-bottom: 20px;"></i>
+                            <h3>Địa chỉ cửa hàng</h3>
+                            <p>123 Đường ABC, Phường Hiệp Thành, Thủ Dầu Một, Bình Dương</p>
+                            <p>Mở cửa: 8:00 - 22:00 hàng ngày</p>
+                        </div>
+                    </div>
+                    
+                    <h3>Gửi tin nhắn cho chúng tôi</h3>
+                    <form onsubmit="event.preventDefault(); submitContact()">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Họ và tên *</label>
+                                <input type="text" id="contact-name" required placeholder="Nhập họ tên">
+                            </div>
+                            <div class="form-group">
+                                <label>Số điện thoại *</label>
+                                <input type="tel" id="contact-phone" required placeholder="Nhập số điện thoại">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" id="contact-email" required placeholder="email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Tiêu đề *</label>
+                            <input type="text" id="contact-subject" required placeholder="Nhập tiêu đề">
+                        </div>
+                        <div class="form-group">
+                            <label>Nội dung *</label>
+                            <textarea id="contact-message" rows="5" required placeholder="Nhập nội dung cần hỗ trợ..."></textarea>
+                        </div>
+                        <button class="btn-primary">GỬI TIN NHẮN</button>
+                    </form>
+                ` 
+            },
+            // ... other pages remain similar with enhanced content
+        };
+
+        // ================= 3. APP STATE & UTILITIES =================
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        let wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+        let user = JSON.parse(localStorage.getItem('user')) || null;
+        let currentView = 'home';
+        let currentProducts = [...products];
+        let currentPage = 1;
+        const productsPerPage = 12;
+        
+        const fmt = n => n ? n.toLocaleString('vi-VN') + 'đ' : '0đ';
+        const formatNumber = n => n.toLocaleString('vi-VN');
+
+        // ================= 4. INITIALIZATION FUNCTIONS =================
+        function initApp() {
+            renderProducts();
+            updateCartUI();
+            updateWishlistUI();
+            updateUserUI();
+            initHeroSlider();
+            loadAddressData();
+            setupEventListeners();
+        }
+        
+        function initHeroSlider() {
+            if ($('#hero-slider').length) {
+                $('#hero-slider').slick({
+                    dots: true,
+                    infinite: true,
+                    speed: 500,
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    autoplay: true,
+                    autoplaySpeed: 5000,
+                    arrows: false,
+                    responsive: [
+                        {
+                            breakpoint: 768,
+                            settings: {
+                                dots: true
+                            }
+                        }
+                    ]
+                });
+            }
+        }
+        
+        function setupEventListeners() {
+            // Search with debounce
+            let searchTimeout;
+            document.getElementById('search').addEventListener('input', function(e) {
+                clearTimeout(searchTimeout);
+                searchTimeout = setTimeout(() => {
+                    doSearch(e.target.value);
+                }, 300);
+            });
+            
+            // Close modals on ESC
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeAll();
+            });
+        }
+        
+        function loadAddressData() {
+            // Mock address data - in real app, you would fetch from API
+            const provinces = [
+                { id: 1, name: "TP Hồ Chí Minh" },
+                { id: 2, name: "Hà Nội" },
+                { id: 3, name: "Đà Nẵng" },
+                { id: 4, name: "Bình Dương" },
+                { id: 5, name: "Đồng Nai" }
+            ];
+            
+            const provinceSelect = document.getElementById('ck-province');
+            if (provinceSelect) {
+                provinceSelect.innerHTML = '<option value="">Chọn tỉnh/thành phố</option>' +
+                    provinces.map(p => `<option value="${p.id}">${p.name}</option>`).join('');
+            }
+        }
+        
+        function loadDistricts() {
+            // Mock districts
+            const districts = [
+                { id: 1, provinceId: 4, name: "Thủ Dầu Một" },
+                { id: 2, provinceId: 4, name: "Thuận An" },
+                { id: 3, provinceId: 4, name: "Dĩ An" }
+            ];
+            
+            const provinceId = document.getElementById('ck-province').value;
+            const districtSelect = document.getElementById('ck-district');
+            
+            districtSelect.innerHTML = '<option value="">Chọn quận/huyện</option>';
+            
+            if (provinceId) {
+                districts.filter(d => d.provinceId == provinceId).forEach(d => {
+                    districtSelect.innerHTML += `<option value="${d.id}">${d.name}</option>`;
+                });
+            }
+        }
+        
+        function loadWards() {
+            // Mock wards
+            const wards = [
+                { id: 1, districtId: 1, name: "Phường Hiệp Thành" },
+                { id: 2, districtId: 1, name: "Phường Phú Hòa" },
+                { id: 3, districtId: 1, name: "Phường Phú Lợi" }
+            ];
+            
+            const districtId = document.getElementById('ck-district').value;
+            const wardSelect = document.getElementById('ck-ward');
+            
+            wardSelect.innerHTML = '<option value="">Chọn phường/xã</option>';
+            
+            if (districtId) {
+                wards.filter(w => w.districtId == districtId).forEach(w => {
+                    wardSelect.innerHTML += `<option value="${w.id}">${w.name}</option>`;
+                });
+            }
+        }
+
+        // ================= 5. PRODUCT RENDERING & FILTERING =================
+        function renderProducts() {
+            const grid = document.getElementById('grid');
+            const pagination = document.getElementById('pagination');
+            
+            if (!currentProducts.length) {
+                grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;padding:40px;color:#666">Không tìm thấy sản phẩm nào.</p>';
+                pagination.innerHTML = '';
+                return;
+            }
+            
+            // Calculate pagination
+            const totalPages = Math.ceil(currentProducts.length / productsPerPage);
+            const startIndex = (currentPage - 1) * productsPerPage;
+            const endIndex = startIndex + productsPerPage;
+            const pageProducts = currentProducts.slice(startIndex, endIndex);
+            
+            // Render products
+            grid.innerHTML = pageProducts.map(p => `
+                <div class="card">
+                    <div class="card-badges">
+                        ${p.tags.includes('new') ? '<span class="badge badge-new">MỚI</span>' : ''}
+                        ${p.tags.includes('sale') ? '<span class="badge badge-sale">SALE</span>' : ''}
+                        ${p.tags.includes('popular') ? '<span class="badge badge-popular">HOT</span>' : ''}
+                    </div>
+                    <div class="card-actions">
+                        <div class="card-action-btn" onclick="toggleWishlistItem(${p.id})" title="Thêm vào yêu thích">
+                            <i class="${wishlist.some(w => w.id === p.id) ? 'fas' : 'far'} fa-heart"></i>
+                        </div>
+                        <div class="card-action-btn" onclick="quickView(${p.id})" title="Xem nhanh">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                    </div>
+                    <div class="card-img" onclick="viewProduct(${p.id})">
+                        <img src="${p.img}" alt="${p.name}" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <span class="c-cat">${p.category}</span>
+                        <h3 class="c-name" title="${p.name}">${p.name}</h3>
+                        <div class="rating">
+                            ${generateStars(p.rating)}
+                            <span class="rating-count">(${formatNumber(p.reviewCount)})</span>
+                        </div>
+                        <div class="c-price">
+                            ${p.salePrice ? `<span class="price-old">${fmt(p.price)}</span>` : ''}
+                            <span class="price">${fmt(p.salePrice || p.price)}</span>
+                        </div>
+                        <div class="stock ${p.stock > 10 ? 'stock-in' : p.stock > 0 ? 'stock-low' : 'stock-out'}">
+                            ${p.stock > 10 ? 'Còn hàng' : p.stock > 0 ? `Còn ${p.stock} sản phẩm` : 'Hết hàng'}
+                        </div>
+                        <select class="size-opt" id="s-${p.id}">
+                            <option value="">Chọn Size</option>
+                            ${p.sizes.map(s => `<option value="${s}">Size ${s}</option>`).join('')}
+                        </select>
+                        <button class="add-btn ${cart.some(c => c.id === p.id) ? 'added' : ''}" 
+                                onclick="addToCart(${p.id})" 
+                                ${p.stock === 0 ? 'disabled style="opacity:0.5;cursor:not-allowed"' : ''}>
+                            <i class="fas ${cart.some(c => c.id === p.id) ? 'fa-check' : 'fa-cart-plus'}"></i>
+                            ${cart.some(c => c.id === p.id) ? 'ĐÃ THÊM' : (p.stock === 0 ? 'HẾT HÀNG' : 'THÊM VÀO GIỎ')}
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            
+            // Render pagination
+            if (totalPages > 1) {
+                let paginationHTML = '';
+                
+                if (currentPage > 1) {
+                    paginationHTML += `<button class="btn-secondary" onclick="changePage(${currentPage - 1})">Trước</button>`;
+                }
+                
+                for (let i = 1; i <= totalPages; i++) {
+                    if (i === 1 || i === totalPages || (i >= currentPage - 2 && i <= currentPage + 2)) {
+                        paginationHTML += `<button class="${i === currentPage ? 'btn-primary' : 'btn-secondary'}" onclick="changePage(${i})">${i}</button>`;
+                    } else if (i === currentPage - 3 || i === currentPage + 3) {
+                        paginationHTML += `<span style="padding: 10px 15px;">...</span>`;
+                    }
+                }
+                
+                if (currentPage < totalPages) {
+                    paginationHTML += `<button class="btn-secondary" onclick="changePage(${currentPage + 1})">Sau</button>`;
+                }
+                
+                pagination.innerHTML = paginationHTML;
+                pagination.style.display = 'flex';
+            } else {
+                pagination.innerHTML = '';
+                pagination.style.display = 'none';
+            }
+        }
+        
+        function generateStars(rating) {
+            let stars = '';
+            const fullStars = Math.floor(rating);
+            const halfStar = rating % 1 >= 0.5;
+            const emptyStars = 5 - fullStars - (halfStar ? 1 : 0);
+            
+            for (let i = 0; i < fullStars; i++) stars += '<i class="fas fa-star"></i>';
+            if (halfStar) stars += '<i class="fas fa-star-half-alt"></i>';
+            for (let i = 0; i < emptyStars; i++) stars += '<i class="far fa-star"></i>';
+            
+            return stars;
+        }
+        
+        function changePage(page) {
+            currentPage = page;
+            renderProducts();
+            window.scrollTo({ top: document.getElementById('shop-area').offsetTop - 100, behavior: 'smooth' });
+        }
+        
+        function sortProducts(criteria) {
+            switch(criteria) {
+                case 'price-asc':
+                    currentProducts.sort((a, b) => (a.salePrice || a.price) - (b.salePrice || b.price));
+                    break;
+                case 'price-desc':
+                    currentProducts.sort((a, b) => (b.salePrice || b.price) - (a.salePrice || a.price));
+                    break;
+                case 'name':
+                    currentProducts.sort((a, b) => a.name.localeCompare(b.name));
+                    break;
+                case 'popular':
+                    currentProducts.sort((a, b) => b.rating - a.rating);
+                    break;
+                default: // newest
+                    currentProducts.sort((a, b) => b.id - a.id);
+            }
+            currentPage = 1;
+            renderProducts();
+        }
+        
+        function filterPrice(range) {
+            goHome();
+            if (range === 'all') {
+                currentProducts = [...products];
+            } else {
+                const [min, max] = range.split('-').map(Number);
+                currentProducts = products.filter(p => {
+                    const price = p.salePrice || p.price;
+                    return price >= min * 1000000 && price <= max * 1000000;
+                });
+            }
+            currentPage = 1;
+            document.getElementById('list-title').innerText = `Khoảng giá: ${range === 'all' ? 'Tất cả' : range.replace('-', ' - ') + ' triệu'}`;
+            renderProducts();
+        }
+        
+        function changeView(view) {
+            const grid = document.getElementById('grid');
+            if (view === 'list') {
+                grid.style.gridTemplateColumns = '1fr';
+                grid.classList.add('list-view');
+            } else {
+                grid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(280px, 1fr))';
+                grid.classList.remove('list-view');
+            }
+        }
+        
+        function doSearch(query) {
+            const searchBox = document.getElementById('search');
+            const suggestions = document.getElementById('search-suggestions');
+            
+            if (!query && searchBox) query = searchBox.value;
+            if (!query) {
+                suggestions.classList.remove('active');
+                return;
+            }
+            
+            const results = products.filter(p => 
+                p.name.toLowerCase().includes(query.toLowerCase()) ||
+                p.category.toLowerCase().includes(query.toLowerCase()) ||
+                p.brand.toLowerCase().includes(query.toLowerCase())
+            ).slice(0, 5);
+            
+            if (results.length > 0) {
+                suggestions.innerHTML = results.map(p => `
+                    <div class="search-item" onclick="viewProduct(${p.id})">
+                        <img src="${p.img}" class="search-item-img" alt="${p.name}">
+                        <div class="search-item-info">
+                            <div class="search-item-name">${p.name}</div>
+                            <div class="search-item-price">${fmt(p.salePrice || p.price)}</div>
+                        </div>
+                    </div>
+                `).join('');
+                suggestions.classList.add('active');
+            } else {
+                suggestions.innerHTML = '<div class="search-item" style="justify-content:center;color:#666">Không tìm thấy sản phẩm</div>';
+                suggestions.classList.add('active');
+            }
+        }
+        
+        function filterCat(category) {
+            goHome();
+            document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+            document.getElementById(`nav-${category}`)?.classList.add('active');
+            
+            currentProducts = products.filter(p => p.category === category);
+            currentPage = 1;
+            document.getElementById('list-title').innerText = `Sản Phẩm: ${category}`;
+            renderProducts();
+            
+            setTimeout(() => document.getElementById('shop-area').scrollIntoView({ behavior: 'smooth' }), 100);
+        }
+        
+        function filterSale() {
+            goHome();
+            document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+            document.getElementById('nav-Sale')?.classList.add('active');
+            
+            currentProducts = products.filter(p => p.salePrice !== null);
+            currentPage = 1;
+            document.getElementById('list-title').innerText = 'Sản Phẩm Khuyến Mãi';
+            renderProducts();
+        }
+
+        // ================= 6. PRODUCT DETAIL VIEW =================
+        function viewProduct(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            
+            currentView = 'product';
+            document.getElementById('home-view').style.display = 'none';
+            document.getElementById('page-view').style.display = 'none';
+            document.getElementById('checkout-view').style.display = 'none';
+            document.getElementById('product-view').style.display = 'block';
+            
+            document.getElementById('product-category').innerText = product.category;
+            document.getElementById('product-name-bc').innerText = product.name;
+            
+            const detailContainer = document.getElementById('product-detail');
+            detailContainer.innerHTML = `
+                <div class="product-images">
+                    <div class="main-image" id="main-image">
+                        <img src="${product.img}" alt="${product.name}" id="main-img">
+                    </div>
+                    <div class="thumbnail-list">
+                        ${product.imgs.map((img, index) => `
+                            <div class="thumbnail ${index === 0 ? 'active' : ''}" onclick="changeProductImage('${img}', this)">
+                                <img src="${img}" alt="${product.name} - ${index + 1}">
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h1>${product.name}</h1>
+                    <div class="product-meta">
+                        <div class="product-price">
+                            ${product.salePrice ? `
+                                <span class="price-old">${fmt(product.price)}</span>
+                                <span class="price">${fmt(product.salePrice)}</span>
+                            ` : `<span class="price">${fmt(product.price)}</span>`}
+                        </div>
+                        <div class="product-stock ${product.stock > 10 ? 'stock-in' : product.stock > 0 ? 'stock-low' : 'stock-out'}">
+                            ${product.stock > 10 ? 'Còn hàng' : product.stock > 0 ? `Còn ${product.stock} sản phẩm` : 'Hết hàng'}
+                        </div>
+                    </div>
+                    <div class="rating">
+                        ${generateStars(product.rating)}
+                        <span class="rating-count">${formatNumber(product.reviewCount)} đánh giá</span>
+                    </div>
+                    
+                    <div class="product-description">
+                        <h3>Mô tả sản phẩm</h3>
+                        <p>${product.description}</p>
+                        <ul>
+                            <li>Thương hiệu: ${product.brand}</li>
+                            <li>Danh mục: ${product.category}</li>
+                            <li>Mã sản phẩm: SP${String(product.id).padStart(4, '0')}</li>
+                            <li>Tình trạng: ${product.stock > 0 ? 'Còn hàng' : 'Hết hàng'}</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Chọn màu sắc:</label>
+                            <div class="size-selector">
+                                ${product.colors.map(color => `
+                                    <div class="size-btn" onclick="selectColor(this, '${color}')">${color}</div>
+                                `).join('')}
+                            </div>
+                        </div>
+                        
+                        <div class="option-group">
+                            <label>Chọn size:</label>
+                            <div class="size-selector" id="size-selector">
+                                ${product.sizes.map(size => `
+                                    <div class="size-btn ${product.stock <= 0 ? 'disabled' : ''}" 
+                                         onclick="${product.stock > 0 ? `selectSize(this, ${size})` : ''}">
+                                        ${size}
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                        
+                        <div class="quantity-selector">
+                            <label>Số lượng:</label>
+                            <button class="qty-btn" onclick="changeQuantity(-1)">-</button>
+                            <input type="number" class="qty-input" id="product-qty" value="1" min="1" max="${product.stock}">
+                            <button class="qty-btn" onclick="changeQuantity(1)">+</button>
+                            <span style="color: #666; font-size: 0.9rem; margin-left: 10px;">${product.stock} sản phẩm có sẵn</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="btn-primary" onclick="addToCart(${product.id}, true)" ${product.stock === 0 ? 'disabled' : ''}>
+                            <i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ HÀNG
+                        </button>
+                        <button class="btn-outline" onclick="toggleWishlistItem(${product.id})">
+                            <i class="${wishlist.some(w => w.id === product.id) ? 'fas' : 'far'} fa-heart"></i>
+                            ${wishlist.some(w => w.id === product.id) ? 'ĐÃ YÊU THÍCH' : 'YÊU THÍCH'}
+                        </button>
+                    </div>
+                    
+                    <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee;">
+                        <h3>Thông tin bổ sung</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                            <div><i class="fas fa-shipping-fast"></i> <b>Giao hàng:</b> 1-3 ngày</div>
+                            <div><i class="fas fa-exchange-alt"></i> <b>Đổi trả:</b> 7 ngày</div>
+                            <div><i class="fas fa-shield-alt"></i> <b>Bảo hành:</b> Trọn đời</div>
+                            <div><i class="fas fa-check-circle"></i> <b>Chính hãng:</b> 100%</div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function changeProductImage(src, element) {
+            document.getElementById('main-img').src = src;
+            document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+            element.classList.add('active');
+        }
+        
+        function selectColor(element, color) {
+            document.querySelectorAll('.size-selector').firstChild?.querySelectorAll('.size-btn').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            toast(`Đã chọn màu: ${color}`, 'success');
+        }
+        
+        function selectSize(element, size) {
+            document.querySelectorAll('#size-selector .size-btn').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            toast(`Đã chọn size: ${size}`, 'success');
+        }
+        
+        function changeQuantity(delta) {
+            const input = document.getElementById('product-qty');
+            const productId = parseInt(window.location.hash.replace('#product-', ''));
+            const product = products.find(p => p.id === productId);
+            
+            if (!product) return;
+            
+            let newValue = parseInt(input.value) + delta;
+            if (newValue < 1) newValue = 1;
+            if (newValue > product.stock) newValue = product.stock;
+            
+            input.value = newValue;
+        }
+        
+        function quickView(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            
+            const modal = document.getElementById('quickview-modal');
+            const content = document.getElementById('quickview-content');
+            
+            content.innerHTML = `
+                <div class="product-detail" style="gap: 30px;">
+                    <div class="product-images">
+                        <div class="main-image" style="height: 300px;">
+                            <img src="${product.img}" alt="${product.name}">
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h2 style="font-size: 1.5rem;">${product.name}</h2>
+                        <div class="product-price" style="margin: 15px 0;">
+                            ${product.salePrice ? `
+                                <span class="price-old">${fmt(product.price)}</span>
+                                <span class="price">${fmt(product.salePrice)}</span>
+                            ` : `<span class="price">${fmt(product.price)}</span>`}
+                        </div>
+                        <div class="rating">
+                            ${generateStars(product.rating)}
+                            <span class="rating-count">${formatNumber(product.reviewCount)} đánh giá</span>
+                        </div>
+                        <p style="margin: 15px 0; color: #666;">${product.description.substring(0, 150)}...</p>
+                        
+                        <div class="product-actions" style="margin-top: 20px;">
+                            <button class="btn-primary" onclick="addToCart(${product.id}); closeAll()" ${product.stock === 0 ? 'disabled' : ''}>
+                                <i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ
+                            </button>
+                            <button class="btn-outline" onclick="viewProduct(${product.id}); closeAll()">
+                                <i class="fas fa-eye"></i> XEM CHI TIẾT
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            modal.classList.add('active');
+            document.getElementById('overlay').classList.add('active');
+        }
+
+        // ================= 7. CART FUNCTIONS =================
+        function addToCart(id, fromDetail = false) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            
+            // Get selected size from dropdown or selected size button
+            let size;
+            if (fromDetail) {
+                const selectedSize = document.querySelector('#size-selector .size-btn.selected');
+                size = selectedSize ? selectedSize.textContent.trim() : null;
+            } else {
+                size = document.getElementById(`s-${id}`)?.value;
+            }
+            
+            if (!size && product.sizes.length > 0) {
+                toast('Vui lòng chọn size giày!', 'error');
+                return;
+            }
+            
+            // Check stock
+            if (product.stock <= 0) {
+                toast('Sản phẩm đã hết hàng!', 'error');
+                return;
+            }
+            
+            // Check if product already in cart
+            const existingItem = cart.find(item => item.id === id && item.size === size);
+            
+            if (existingItem) {
+                // Update quantity if same size
+                if (existingItem.quantity < product.stock) {
+                    existingItem.quantity += 1;
+                    toast(`Đã cập nhật số lượng ${product.name}`, 'success');
+                } else {
+                    toast('Đã đạt số lượng tối đa trong kho!', 'warning');
+                }
+            } else {
+                // Add new item
+                cart.push({
+                    ...product,
+                    size: size,
+                    quantity: 1,
+                    cartId: Date.now()
+                });
+                toast(`Đã thêm ${product.name} vào giỏ hàng`, 'success');
+            }
+            
+            saveCart();
+            
+            // Update add button
+            if (!fromDetail) {
+                const addBtn = document.querySelector(`button[onclick="addToCart(${id})"]`);
+                if (addBtn) {
+                    addBtn.innerHTML = '<i class="fas fa-check"></i> ĐÃ THÊM';
+                    addBtn.classList.add('added');
+                    setTimeout(() => {
+                        addBtn.innerHTML = '<i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ';
+                        addBtn.classList.remove('added');
+                    }, 2000);
+                }
+            }
+            
+            // Auto open cart if not from detail page
+            if (!fromDetail) {
+                toggleCart();
+            }
+        }
+        
+        function updateCartItem(cartId, delta) {
+            const item = cart.find(item => item.cartId === cartId);
+            if (!item) return;
+            
+            const product = products.find(p => p.id === item.id);
+            if (!product) return;
+            
+            const newQty = item.quantity + delta;
+            
+            if (newQty < 1) {
+                removeCartItem(cartId);
+                return;
+            }
+            
+            if (newQty > product.stock) {
+                toast('Đã đạt số lượng tối đa trong kho!', 'warning');
+                return;
+            }
+            
+            item.quantity = newQty;
+            saveCart();
+        }
+        
+        function removeCartItem(cartId) {
+            cart = cart.filter(item => item.cartId !== cartId);
+            saveCart();
+            toast('Đã xóa sản phẩm khỏi giỏ hàng', 'success');
+        }
+        
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartUI();
+        }
+        
+        function updateCartUI() {
+            // Update cart count
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('c-num').innerText = totalItems;
+            document.getElementById('c-count').innerText = totalItems;
+            
+            // Update cart total
+            const total = cart.reduce((sum, item) => sum + (item.salePrice || item.price) * item.quantity, 0);
+            document.getElementById('c-total').innerText = fmt(total);
+            document.getElementById('cart-total-mini').innerText = fmt(total);
+            
+            // Update cart list
+            const list = document.getElementById('c-list');
+            if (cart.length === 0) {
+                list.innerHTML = `
+                    <div style="text-align: center; padding: 40px 20px; color: #666;">
+                        <i class="fas fa-shopping-cart" style="font-size: 3rem; opacity: 0.3; margin-bottom: 20px;"></i>
+                        <p>Giỏ hàng của bạn đang trống</p>
+                        <button class="btn-primary" style="margin-top: 20px;" onclick="toggleCart(); goHome()">TIẾP TỤC MUA SẮM</button>
+                    </div>
+                `;
+            } else {
+                list.innerHTML = cart.map(item => `
+                    <div class="cart-item">
+                        <img src="${item.img}" alt="${item.name}">
+                        <div class="cart-info">
+                            <h4>${item.name}</h4>
+                            <div class="cart-meta">Size: ${item.size}</div>
+                            <div class="cart-price">${fmt(item.salePrice || item.price)}</div>
+                            <div class="cart-qty">
+                                <button onclick="updateCartItem(${item.cartId}, -1)">-</button>
+                                <input type="text" value="${item.quantity}" readonly>
+                                <button onclick="updateCartItem(${item.cartId}, 1)">+</button>
+                                <span style="margin-left: 10px; font-size: 0.9rem; color: #666;">${item.stock} có sẵn</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-trash-alt" style="cursor:pointer; color:#bbb; font-size: 1.2rem;" 
+                           onclick="removeCartItem(${item.cartId})"></i>
+                    </div>
+                `).join('');
+            }
+            
+            // Update checkout total
+            document.getElementById('order-subtotal').innerText = fmt(total);
+            document.getElementById('order-total').innerText = fmt(total + 30000);
+        }
+        
+        function applyCoupon() {
+            const code = document.getElementById('coupon-code').value;
+            const validCoupons = {
+                'WELCOME15': 15,
+                'SALE10': 10,
+                'SUMMER20': 20
+            };
+            
+            if (validCoupons[code]) {
+                const discountPercent = validCoupons[code];
+                const total = cart.reduce((sum, item) => sum + (item.salePrice || item.price) * item.quantity, 0);
+                const discount = total * discountPercent / 100;
+                
+                document.getElementById('order-discount').innerText = `-${fmt(discount)}`;
+                document.getElementById('order-total').innerText = fmt(total + 30000 - discount);
+                
+                toast(`Áp dụng thành công mã giảm giá ${discountPercent}%!`, 'success');
+            } else {
+                toast('Mã giảm giá không hợp lệ hoặc đã hết hạn!', 'error');
+            }
+        }
+
+        // ================= 8. WISHLIST FUNCTIONS =================
+        function toggleWishlistItem(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            
+            const index = wishlist.findIndex(item => item.id === id);
+            
+            if (index === -1) {
+                wishlist.push(product);
+                toast(`Đã thêm ${product.name} vào yêu thích`, 'success');
+            } else {
+                wishlist.splice(index, 1);
+                toast(`Đã xóa ${product.name} khỏi yêu thích`, 'success');
+            }
+            
+            saveWishlist();
+            
+            // Update heart icon
+            const heartIcons = document.querySelectorAll(`[onclick="toggleWishlistItem(${id})"] i`);
+            heartIcons.forEach(icon => {
+                icon.className = index === -1 ? 'fas fa-heart' : 'far fa-heart';
+            });
+        }
+        
+        function saveWishlist() {
+            localStorage.setItem('wishlist', JSON.stringify(wishlist));
+            updateWishlistUI();
+        }
+        
+        function updateWishlistUI() {
+            document.getElementById('wishlist-count').innerText = wishlist.length;
+            document.getElementById('w-num').innerText = wishlist.length;
+            
+            const list = document.getElementById('w-list');
+            if (wishlist.length === 0) {
+                list.innerHTML = `
+                    <div style="text-align: center; padding: 40px 20px; color: #666;">
+                        <i class="far fa-heart" style="font-size: 3rem; opacity: 0.3; margin-bottom: 20px;"></i>
+                        <p>Danh sách yêu thích trống</p>
+                        <button class="btn-primary" style="margin-top: 20px;" onclick="toggleWishlist(); goHome()">KHÁM PHÁ SẢN PHẨM</button>
+                    </div>
+                `;
+            } else {
+                list.innerHTML = wishlist.map(product => `
+                    <div class="cart-item">
+                        <img src="${product.img}" alt="${product.name}" onclick="viewProduct(${product.id})" style="cursor:pointer">
+                        <div class="cart-info" style="cursor:pointer" onclick="viewProduct(${product.id})">
+                            <h4>${product.name}</h4>
+                            <div class="cart-price">${fmt(product.salePrice || product.price)}</div>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 10px;">
+                            <i class="fas fa-cart-plus" style="cursor:pointer; color:#666; font-size: 1.2rem;" 
+                               onclick="addToCart(${product.id})" title="Thêm vào giỏ hàng"></i>
+                            <i class="fas fa-trash-alt" style="cursor:pointer; color:#666; font-size: 1.2rem;" 
+                               onclick="toggleWishlistItem(${product.id})" title="Xóa khỏi yêu thích"></i>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        // ================= 9. USER AUTHENTICATION =================
+        function openAuth(tab = 'login') {
+            document.getElementById('auth-modal').classList.add('active');
+            document.getElementById('overlay').classList.add('active');
+            switchAuthTab(tab);
+        }
+        
+        function switchAuthTab(tab) {
+            document.querySelectorAll('.auth-tab').forEach(t => t.classList.remove('active'));
+            document.querySelector(`.auth-tab:nth-child(${tab === 'login' ? 1 : 2})`).classList.add('active');
+            
+            document.getElementById('login-form').style.display = tab === 'login' ? 'block' : 'none';
+            document.getElementById('register-form').style.display = tab === 'register' ? 'block' : 'none';
+        }
+        
+        function openForgotPassword() {
+            closeAll();
+            document.getElementById('forgot-modal').classList.add('active');
+            document.getElementById('overlay').classList.add('active');
+        }
+        
+        function login() {
+            const email = document.getElementById('login-email').value;
+            const password = document.getElementById('login-pass').value;
+            
+            // Mock authentication
+            if ((email === 'admin@beyoneder.com' && password === 'admin123') || 
+                (email === 'user@example.com' && password === 'user123')) {
+                
+                user = {
+                    id: email === 'admin@beyoneder.com' ? 1 : 2,
+                    name: email === 'admin@beyoneder.com' ? 'Admin' : 'Người dùng',
+                    email: email,
+                    phone: '0909123456',
+                    address: '123 Đường ABC, TP.HCM',
+                    role: email === 'admin@beyoneder.com' ? 'admin' : 'user',
+                    joinDate: '2023-01-15'
+                };
+                
+                localStorage.setItem('user', JSON.stringify(user));
+                updateUserUI();
+                closeAll();
+                toast('Đăng nhập thành công!', 'success');
+            } else {
+                toast('Email hoặc mật khẩu không đúng!', 'error');
+            }
+        }
+        
+        function register() {
+            const name = document.getElementById('reg-name').value;
+            const phone = document.getElementById('reg-phone').value;
+            const email = document.getElementById('reg-email').value;
+            const password = document.getElementById('reg-pass').value;
+            const password2 = document.getElementById('reg-pass2').value;
+            
+            if (!name || !phone || !email || !password) {
+                toast('Vui lòng điền đầy đủ thông tin!', 'error');
+                return;
+            }
+            
+            if (password !== password2) {
+                toast('Mật khẩu xác nhận không khớp!', 'error');
+                return;
+            }
+            
+            if (!document.getElementById('reg-terms').checked) {
+                toast('Vui lòng đồng ý với điều khoản dịch vụ!', 'error');
+                return;
+            }
+            
+            // Mock registration
+            user = {
+                id: Date.now(),
+                name: name,
+                email: email,
+                phone: phone,
+                address: '',
+                role: 'user',
+                joinDate: new Date().toISOString().split('T')[0]
+            };
+            
+            localStorage.setItem('user', JSON.stringify(user));
+            updateUserUI();
+            closeAll();
+            toast('Đăng ký thành công! Chào mừng đến với BEYONEDER!', 'success');
+        }
+        
+        function resetPassword() {
+            const email = document.getElementById('reset-email').value;
+            
+            if (!email) {
+                toast('Vui lòng nhập email đăng ký!', 'error');
+                return;
+            }
+            
+            // Mock reset
+            toast('Đã gửi email khôi phục mật khẩu. Vui lòng kiểm tra hộp thư!', 'success');
+            setTimeout(() => {
+                closeAll();
+                openAuth('login');
+            }, 2000);
+        }
+        
+        function logout() {
+            user = null;
+            localStorage.removeItem('user');
+            updateUserUI();
+            toast('Đã đăng xuất thành công!', 'success');
+        }
+        
+        function updateUserUI() {
+            const userDisplay = document.getElementById('user-display');
+            const userStatus = document.getElementById('user-status');
+            
+            if (user) {
+                userDisplay.innerText = user.name;
+                userStatus.innerText = 'Tài khoản';
+            } else {
+                userDisplay.innerText = 'Tài khoản';
+                userStatus.innerText = 'Đăng nhập';
+            }
+        }
+
+        // ================= 10. CHECKOUT & ORDER FUNCTIONS =================
+        function goToCheckout() {
+            if (cart.length === 0) {
+                toast('Giỏ hàng trống!', 'error');
+                return;
+            }
+            
+            // Switch to checkout view
+            currentView = 'checkout';
+            document.getElementById('home-view').style.display = 'none';
+            document.getElementById('page-view').style.display = 'none';
+            document.getElementById('product-view').style.display = 'none';
+            document.getElementById('checkout-view').style.display = 'block';
+            
+            // Reset steps
+            document.querySelectorAll('.step').forEach((step, i) => {
+                step.classList.remove('active', 'completed');
+                if (i === 0) step.classList.add('active');
+            });
+            
+            // Show step 1
+            document.querySelectorAll('#checkout-content > div').forEach((div, i) => {
+                div.style.display = i === 0 ? 'block' : 'none';
+            });
+            
+            // Pre-fill user info if logged in
+            if (user) {
+                document.getElementById('ck-name').value = user.name || '';
+                document.getElementById('ck-phone').value = user.phone || '';
+                document.getElementById('ck-email').value = user.email || '';
+                if (user.address) document.getElementById('ck-address').value = user.address;
+            }
+            
+            toggleCart(); // Close cart sidebar
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function nextStep(step) {
+            // Validate current step
+            if (step === 2) {
+                const form = document.getElementById('shipping-form');
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    return;
+                }
+            }
+            
+            // Update steps
+            document.querySelectorAll('.step').forEach((s, i) => {
+                s.classList.remove('active');
+                if (i < step - 1) s.classList.add('completed');
+                if (i === step - 1) s.classList.add('active');
+            });
+            
+            // Show target step
+            document.querySelectorAll('#checkout-content > div').forEach((div, i) => {
+                div.style.display = i === step - 1 ? 'block' : 'none';
+            });
+            
+            // Update order summary for step 2
+            if (step === 2) {
+                updateOrderSummary();
+            }
+            
+            // Update confirmation for step 3
+            if (step === 3) {
+                updateOrderConfirmation();
+            }
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function prevStep(step) {
+            nextStep(step);
+        }
+        
+        function setPayment(method) {
+            document.querySelectorAll('.p-method').forEach(m => m.classList.remove('active'));
+            document.querySelector(`.p-method:nth-child(${method === 'cod' ? 1 : method === 'banking' ? 2 : method === 'momo' ? 3 : 4})`).classList.add('active');
+        }
+        
+        function updateOrderSummary() {
+            const subtotal = cart.reduce((sum, item) => sum + (item.salePrice || item.price) * item.quantity, 0);
+            const shipping = 30000;
+            const discount = 0; // Would calculate from coupon
+            const total = subtotal + shipping - discount;
+            
+            document.getElementById('order-subtotal').innerText = fmt(subtotal);
+            document.getElementById('order-shipping').innerText = fmt(shipping);
+            document.getElementById('order-discount').innerText = `-${fmt(discount)}`;
+            document.getElementById('order-total').innerText = fmt(total);
+        }
+        
+        function updateOrderConfirmation() {
+            const name = document.getElementById('ck-name').value;
+            const phone = document.getElementById('ck-phone').value;
+            const email = document.getElementById('ck-email').value;
+            const address = document.getElementById('ck-address').value;
+            const province = document.getElementById('ck-province').options[document.getElementById('ck-province').selectedIndex]?.text || '';
+            const district = document.getElementById('ck-district').options[document.getElementById('ck-district').selectedIndex]?.text || '';
+            const ward = document.getElementById('ck-ward').options[document.getElementById('ck-ward').selectedIndex]?.text || '';
+            const note = document.getElementById('ck-note').value;
+            
+            const fullAddress = `${address}, ${ward}, ${district}, ${province}`;
+            
+            const subtotal = cart.reduce((sum, item) => sum + (item.salePrice || item.price) * item.quantity, 0);
+            const shipping = 30000;
+            const total = subtotal + shipping;
+            
+            document.getElementById('order-confirmation').innerHTML = `
+                <div class="order-row">
+                    <span>Thông tin giao hàng:</span>
+                    <span style="text-align: right;">
+                        <div><b>${name}</b></div>
+                        <div>${phone}</div>
+                        <div>${email}</div>
+                        <div>${fullAddress}</div>
+                        ${note ? `<div><i>Ghi chú: ${note}</i></div>` : ''}
+                    </span>
+                </div>
+                <div class="order-row">
+                    <span>Sản phẩm:</span>
+                    <span>
+                        ${cart.map(item => `
+                            <div>${item.name} (Size ${item.size}) x ${item.quantity} - ${fmt((item.salePrice || item.price) * item.quantity)}</div>
+                        `).join('')}
+                    </span>
+                </div>
+                <div class="order-row">
+                    <span>Tạm tính:</span>
+                    <span>${fmt(subtotal)}</span>
+                </div>
+                <div class="order-row">
+                    <span>Phí vận chuyển:</span>
+                    <span>${fmt(shipping)}</span>
+                </div>
+                <div class="order-row total">
+                    <span>Tổng cộng:</span>
+                    <span>${fmt(total)}</span>
+                </div>
+            `;
+        }
+        
+        function placeOrder() {
+            // Show loading
+            const btn = document.querySelector('#checkout-step3 .btn-primary');
+            const originalHTML = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> ĐANG XỬ LÝ...';
+            btn.disabled = true;
+            
+            // Simulate API call
+            setTimeout(() => {
+                // Generate order ID
+                const orderId = 'DD' + Date.now().toString().slice(-8);
+                
+                // Create order object
+                const order = {
+                    id: orderId,
+                    date: new Date().toISOString(),
+                    customer: {
+                        name: document.getElementById('ck-name').value,
+                        phone: document.getElementById('ck-phone').value,
+                        email: document.getElementById('ck-email').value,
+                        address: document.getElementById('ck-address').value + ', ' +
+                                 document.getElementById('ck-ward').options[document.getElementById('ck-ward').selectedIndex]?.text + ', ' +
+                                 document.getElementById('ck-district').options[document.getElementById('ck-district').selectedIndex]?.text + ', ' +
+                                 document.getElementById('ck-province').options[document.getElementById('ck-province').selectedIndex]?.text
+                    },
+                    items: [...cart],
+                    subtotal: cart.reduce((sum, item) => sum + (item.salePrice || item.price) * item.quantity, 0),
+                    shipping: 30000,
+                    total: cart.reduce((sum, item) => sum + (item.salePrice || item.price) * item.quantity, 0) + 30000,
+                    status: 'pending',
+                    paymentMethod: document.querySelector('.p-method.active').textContent.trim()
+                };
+                
+                // Save to localStorage (in real app, send to backend)
+                const orders = JSON.parse(localStorage.getItem('orders') || '[]');
+                orders.push(order);
+                localStorage.setItem('orders', JSON.stringify(orders));
+                
+                // Clear cart
+                cart = [];
+                saveCart();
+                
+                // Show success message
+                btn.innerHTML = originalHTML;
+                btn.disabled = false;
+                
+                alert(`🎉 ĐẶT HÀNG THÀNH CÔNG!\n\nMã đơn hàng: ${orderId}\nTổng tiền: ${fmt(order.total)}\n\nCảm ơn bạn đã mua sắm tại BEYONEDER!\nChúng tôi sẽ liên hệ xác nhận trong ít phút.`);
+                
+                // Reset and go home
+                document.getElementById('checkout-form').reset();
+                goHome();
+            }, 2000);
+        }
+
+        // ================= 11. PAGE NAVIGATION =================
+        function loadPage(key) {
+            const p = pages[key];
+            if (!p) {
+                // Handle dynamic pages
+                const dynamicPages = ['profile', 'orders', 'tracking', 'wishlist', 'faq', 'size-guide'];
+                if (dynamicPages.includes(key)) {
+                    p = { title: key.charAt(0).toUpperCase() + key.slice(1), content: `<h1>${key.charAt(0).toUpperCase() + key.slice(1)}</h1><p>Nội dung trang đang được cập nhật...</p>` };
+                } else {
+                    toast('Trang không tồn tại!', 'error');
+                    return;
+                }
+            }
+            
+            // Update Active Nav
+            document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+            const navItem = document.getElementById(`nav-${key}`);
+            if (navItem) navItem.classList.add('active');
+            
+            // Switch View
+            currentView = 'page';
+            document.getElementById('home-view').style.display = 'none';
+            document.getElementById('page-view').style.display = 'block';
+            document.getElementById('product-view').style.display = 'none';
+            document.getElementById('checkout-view').style.display = 'none';
+            
+            // Inject Content
+            document.getElementById('bc-title').innerText = p.title;
+            document.getElementById('page-body').innerHTML = p.content;
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function goHome() {
+            currentView = 'home';
+            document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+            document.getElementById('nav-home').classList.add('active');
+            
+            document.getElementById('home-view').style.display = 'block';
+            document.getElementById('page-view').style.display = 'none';
+            document.getElementById('product-view').style.display = 'none';
+            document.getElementById('checkout-view').style.display = 'none';
+            
+            document.getElementById('list-title').innerText = "Sản Phẩm Nổi Bật";
+            currentProducts = [...products];
+            currentPage = 1;
+            renderProducts();
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ================= 12. UI UTILITIES =================
+        function toggleCart() {
+            document.getElementById('cart-bar').classList.toggle('active');
+            document.getElementById('overlay').classList.toggle('active');
+        }
+        
+        function toggleWishlist() {
+            document.getElementById('wishlist-bar').classList.toggle('active');
+            document.getElementById('overlay').classList.toggle('active');
+        }
+        
+        function toggleMenu() {
+            document.getElementById('nav-list').classList.toggle('active');
+        }
+        
+        function closeAll() {
+            document.querySelectorAll('.modal, .cart-bar, .overlay, #wishlist-bar').forEach(e => e.classList.remove('active'));
+            document.getElementById('nav-list').classList.remove('active');
+            document.getElementById('search-suggestions').classList.remove('active');
+        }
+        
+        function toast(msg, type = 'info') {
+            const t = document.getElementById('toast');
+            const icon = type === 'success' ? 'fa-check-circle' : 
+                        type === 'error' ? 'fa-exclamation-circle' : 
+                        type === 'warning' ? 'fa-exclamation-triangle' : 'fa-info-circle';
+            
+            t.innerHTML = `<i class="fas ${icon}"></i> ${msg}`;
+            t.className = `show ${type}`;
+            
+            setTimeout(() => t.className = '', 3000);
+        }
+        
+        function submitContact() {
+            toast('Tin nhắn đã được gửi thành công! Chúng tôi sẽ phản hồi sớm nhất.', 'success');
+            setTimeout(() => goHome(), 2000);
+        }
+
+        // ================= 13. ADMIN FUNCTIONS (Basic) =================
+        // In a real application, this would be a separate admin panel
+        function adminLogin() {
+            // Special admin login
+            if (user && user.role === 'admin') {
+                window.location.hash = '#admin';
+                loadAdminPanel();
+            }
+        }
+        
+        function loadAdminPanel() {
+            // This would load a comprehensive admin panel
+            alert('Admin panel would open here in a full application');
+        }
+    </script>
+</body>
+</html>
